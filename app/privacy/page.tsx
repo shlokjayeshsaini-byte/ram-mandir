@@ -1,0 +1,17 @@
+import type { Metadata } from "next";
+import { mandir } from "@/content/site";
+import { PageHead } from "@/components/PageHead";
+export const metadata: Metadata = { title: "Privacy", alternates: { canonical: "/privacy" } };
+export default function Privacy() {
+  return (
+    <>
+      <PageHead title="Privacy" lead="What this website does with your information." />
+      <section className="section"><div className="wrap narrow">
+        <p>This website sets no tracking cookies and carries no advertising.</p>
+        <p>When you use the contact form, your name, email, phone number and message are emailed to the mandir so that we can reply. The email is delivered by a service called Resend. The website itself does not store your message.</p>
+        <p>Donations are made through M-Pesa or your bank. This website never sees your payment details.</p>
+        <p>To see, correct or delete what the mandir holds about you, email <a href={`mailto:${mandir.email}`}>{mandir.email}</a>.</p>
+      </div></section>
+    </>
+  );
+}

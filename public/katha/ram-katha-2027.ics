@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Shree Ram Mandir Nairobi//EN
+BEGIN:VEVENT
+UID:ram-katha-2027@srmnairobi.com
+DTSTAMP:20261216T000000Z
+DTSTART:20270114T140000Z
+DTEND:20270114T170000Z
+RRULE:FREQ=DAILY;COUNT=7
+SUMMARY:Shree Ramcharit Manas Katha
+DESCRIPTION:By Pujya Bhaishri Rameshbhai Oza. Followed by prasad.
+LOCATION:Kenya Brahma Samaj Hall\, 3rd Avenue Parklands\, Nairobi
+END:VEVENT
+END:VCALENDAR

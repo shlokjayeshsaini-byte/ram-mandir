@@ -1,0 +1,60 @@
+/** Programmes, deities and history. Source: srmnairobi.com (about and gallery pages). */
+
+/** day: 0 is Sunday. Set time when the committee confirms it, e.g. "6:30 pm". */
+export const weekly: { day: number; dayName: string; name: string; detail: string; time: string | null }[] = [
+  { day: 1, dayName: "Monday", name: "Ladies' Satsang", detail: "Led by the Stri Sabha", time: null },
+  { day: 2, dayName: "Tuesday", name: "Sunderkand Path", detail: "Recitation from the Ramcharitmanas", time: null },
+  { day: 4, dayName: "Thursday", name: "Jalaram Satsang", detail: "Bhajans in honour of Jalaram Bapa", time: null },
+  { day: 6, dayName: "Saturday", name: "Shree Hanuman Chalisa", detail: "Followed by maha prasad", time: null },
+];
+
+/**
+ * 2027 dates follow the New Delhi panchang. `on` is used for sorting and for
+ * hiding past festivals; `date` is what visitors read.
+ */
+export const festivals: { name: string; date: string; on: string; note: string }[] = [
+  { name: "Makar Sankranti", date: "14 January 2027", on: "2027-01-14", note: "The sun turns north. The first evening of the Ram Katha falls on the same day." },
+  { name: "Maha Shivratri", date: "6 March 2027", on: "2027-03-06", note: "The night of Lord Shiva." },
+  { name: "Holi", date: "22 March 2027", on: "2027-03-22", note: "Holika Dahan is the evening before, 21 March." },
+  { name: "Ram Navmi", date: "15 April 2027", on: "2027-04-15", note: "The birth of Lord Ram." },
+  { name: "Hanuman Jayanti", date: "20 April 2027", on: "2027-04-20", note: "The birth of Hanumanji." },
+  { name: "Janmashtami", date: "24 to 25 August 2027", on: "2027-08-25", note: "Midnight celebration of the birth of Lord Krishna." },
+  { name: "Navratri", date: "From 30 September 2027", on: "2027-10-08", note: "Nine nights, held in the Ram Krishna Hall." },
+  { name: "Dussehra", date: "9 October 2027", on: "2027-10-09", note: "Devotees dress as Ram, Laxman and Hanumanji." },
+  { name: "Diwali and New Year", date: "29 October 2027", on: "2027-10-30", note: "The festival of lights, then the Hindu new year." },
+];
+
+export const deities = [
+  "Ram Pariwar", "Ganeshji", "Hanumanji", "Radha Krishna", "Ambe Maa", "Gayatri Maa", "Lakshmi Narayan",
+  "Shiva Linga", "Shankar Parvati Parivar", "Lord Ayyappa", "Mahavir Swami", "Jalaram Bapa", "Ramdev Pir", "Sai Baba",
+  "Dattatrey", "Garudji", "Ganga Mata", "Shitla Mataji", "Baliya Dev", "Nag Dev", "Gau Mata",
+];
+
+export const history: { when: string; title: string; text: string }[] = [
+  { when: "1919", title: "A foundation stone in Eastleigh", text: "The Marwari Rajputana community of Nairobi raised funds in memory of Maharajah Sumair Singh of Jodhpur and laid the foundation stone of Shree Ram Mandir at Eastleigh, Section III." },
+  { when: "August 1955", title: "The Stri Sabha", text: "The pioneer members of the women's group became active. They later raised money to buy the vacant plot in front of the temple for community and charitable work, where around 500 children were fed every Sunday." },
+  { when: "28 July 1993", title: "A new site in Parklands", text: "The mandir bought its present site that year, and the Kumbh Pooja was performed there." },
+  { when: "21 February 1994", title: "The move", text: "The temple moved to Parklands under the chairmanship of Shri Pravinbhai Dodhia (Batukbhai). Pranpratishtha was performed the next day." },
+  { when: "9 November 1997", title: "Ram Krishna Hall and Vivek Kutir", text: "Both were officially opened." },
+  { when: "21 April 2002", title: "The present temple opens", text: "The Stri Sabha performed the door opening of the renovated temple. It stands on 16 pillars, and families of devotees and well-wishers performed the pillar ceremonies." },
+  { when: "26 May 2002", title: "The Ayyappa temple", text: "Pranpratishtha of the Lord Ayyappa temple, beside the Havan Kund. The mandir's records describe it as the first of its kind on the African continent." },
+];
+
+export const founders = [
+  "Shri Pratapji Bhatti", "Shri Khimrajji Gehlot", "Shri Jai Singhji", "Shri Sohan Singhji", "Shri Ganeshji", "Shri Peeru Mistry",
+  "Shri Johar Singh Thakar", "Shri Nathooramji", "Shri Lalooji", "Shri Bhutaramji", "Shri Dhoolamji",
+];
+
+export const striSabha = [
+  "Smt. Shakuntala Devi Sharma", "Smt. Savitri Devi Sharma", "Smt. Leela Devi Sharma", "Smt. Krishnakumari Sharma", "Smt. Hira Devi Bhatti",
+  "Smt. Durgaben Parmar", "Smt. Kaushlya Rajput", "Smt. Veera Devi", "Smt. Mayawanti Aggarwal", "Smt. Ishwar Devi Aggarwal", "Smt. Mohin Galot",
+  "Smt. Harbans Chawla", "Smt. Bhawari Devi", "Smt. Madhya Devi", "Smt. Puspha Ratod", "Smt. Sushila Devi Bhalla", "Smt. Saviti Behal",
+  "Smt. Krishna Bhatti", "Smt. Brijna Behal",
+];
+
+export const places = [
+  { name: "Ram Krishna Hall", text: "A large hall for functions and for Navratri, with a fully equipped modern kitchen and two levels of underground parking." },
+  { name: "First-floor hall", text: "A smaller hall, on the same floor as the residences for priests and visiting sages." },
+  { name: "Havan Kund", text: "The place of the sacred fire, beside the Ayyappa temple." },
+  { name: "Vivek Kutir", text: "Opened together with the Ram Krishna Hall in 1997." },
+];
