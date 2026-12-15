@@ -100,7 +100,7 @@ export default function Home() {
         <div className="wrap home-grid">
           <div>
             <h2>A home for our elders</h2>
-            <p className="lead">We plan to build the first community retirement home of its kind in the region, right beside the mandir.</p>
+            <p className="lead">We plan to build a retirement home right beside the mandir. We know of no other like it in East and Central Africa.</p>
             <dl className="big-facts">
               <div><dt>beds completely free, for elders who cannot afford to pay</dt><dd>42</dd></div>
               <div><dt>more beds, in one-bed and two-bed rooms</dt><dd>142</dd></div>
@@ -127,8 +127,8 @@ export default function Home() {
           <Pic shot={kitchen} sizes="(max-width: 900px) 92vw, 620px" className="seva-a" />
           <Pic shot={pot} sizes="(max-width: 900px) 60vw, 380px" className="seva-b" />
           <div>
-            <h2>2,000 children fed in a day</h2>
-            <p className="lead">On 12 January 2026 our volunteers cooked a meal for 2,000 children. The kitchen always has room for another pair of hands.</p>
+            <h2>Food for 2,000 children</h2>
+            <p className="lead">On 12 January 2026 our volunteers prepared a food donation for 2,000 children. The kitchen always has room for another pair of hands.</p>
             <div className="actions"><Link className="btn" href="/seva">Join the seva</Link></div>
           </div>
         </div>

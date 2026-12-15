@@ -1,7 +1,7 @@
 /** The retirement home project. Source: the mandir's New Year announcement and the Ram Katha invitation. */
 export const project = {
   title: "A retirement home for our elders",
-  lead: "Shree Ram Mandir is building a home where elders of our community can live a dignified and comfortable retired life, beside the mandir in Parklands.",
+  lead: "Shree Ram Mandir plans to build a home where elders of our community can live a dignified and comfortable retired life, beside the mandir in Parklands.",
   cost: "KES 1 billion",
   why: [
     "In many of our homes, children go abroad to study in the UK, the USA, Canada, Australia and other countries, and most do not come back. They still want their ageing parents to be looked after. Many parents do not want to leave Kenya.",
@@ -13,7 +13,8 @@ export const project = {
     { value: "142", label: "more beds, in one-bed and two-bed rooms" },
     { value: "KES 1 billion", label: "estimated project cost" },
   ],
-  size: "Three basement levels, two ground floors and 11 floors above.",
+  // The announcement says 11 floors above ground but describes ten. Give the number once confirmed.
+  size: "Three basement levels and two ground floors, with the hospital, the hall and the homes above.",
   /** Top of the building first. `kind` sets the colour. */
   floors: [
     { level: "Third to tenth floors", kind: "homes", title: "142 beds", text: "One-bed and two-bed rooms for residents." },

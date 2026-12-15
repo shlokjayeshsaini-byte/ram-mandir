@@ -2,6 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState, useSyncExternalStore } from "react";
+import { usePathname } from "next/navigation";
 import { nativeApp } from "@/content/app";
 
 type InstallEvent = Event & { prompt: () => Promise<void> };
@@ -11,6 +12,13 @@ const subscribe = (cb: () => void) => { listeners.add(cb); return () => { listen
 
 /** Registers the service worker and keeps Android's install prompt for later. */
 export function AppSetup() {
+  const path = usePathname();
+  // Moving between pages does not load a full page, so keep a copy for offline use here.
+  useEffect(() => {
+    if (process.env.NODE_ENV !== "production" || !("caches" in window) || !navigator.onLine) return;
+    const id = setTimeout(() => { caches.open("pages-v1").then((c) => c.add(path)).catch(() => {}); }, 1500);
+    return () => clearTimeout(id);
+  }, [path]);
   useEffect(() => {
     const keep = (e: Event) => { e.preventDefault(); saved = e as InstallEvent; listeners.forEach((l) => l()); };
     const done = () => { saved = null; listeners.forEach((l) => l()); };

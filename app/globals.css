@@ -96,7 +96,7 @@ main:focus { outline: none; }
 }
 
 /* Home: the mandir against a white sky, and the sun of Ram's own line */
-.hero { position: relative; display: flex; flex-direction: column; min-height: min(calc(100svh - var(--head) - 120px), 820px); overflow: hidden; }
+.hero { position: relative; display: flex; flex-direction: column; min-height: max(min(calc(100svh - var(--head) - 120px), 820px), calc(410px + 17.5vw)); overflow: hidden; }
 .hero-tall { min-height: min(calc(100svh - var(--head)), 900px); }
 .hero-copy { position: relative; z-index: 2; padding-top: clamp(24px, 4.5vh, 64px); }
 .hero-copy > * { max-width: 620px; }
@@ -360,7 +360,10 @@ summary { padding: 20px 0; font-weight: 600; font-size: 1.25rem; cursor: pointer
   .give-grid > .pic { display: none; }
   .steps { grid-template-columns: 1fr 1fr; }
 }
+@media (min-width: 901px) { .page-head:has(+ .katha-strip) { padding-bottom: 44px; } }
+@media (min-width: 761px) and (max-width: 1000px) { .chip { font-size: .8125rem; padding: 3px 4px 2px; } }
 @media (max-width: 900px) {
+  .shrines-all li:last-child { grid-column: 1 / -1; justify-self: center; width: 48%; }
   :root { --head: 76px; }
   .split, .three, .band-split, .katha-grid, .invite, .darshan-grid, .inside-copy, .days, .home-grid, .footer-grid, .has-photo .page-head-grid { grid-template-columns: minmax(0, 1fr); }
   .has-photo .page-head-grid { padding-inline: 0; }
@@ -492,6 +495,8 @@ summary { padding: 20px 0; font-weight: 600; font-size: 1.25rem; cursor: pointer
   .tabs::-webkit-scrollbar { display: none; }
   .tabs button { flex: none; min-height: 48px; padding: 6px 18px 4px; font: 600 1.0625rem var(--body); color: var(--maroon); background: #fff; border: 1px solid var(--maroon); border-radius: 4px; }
   .tabs button[aria-pressed="true"] { background: var(--maroon); color: #fff; }
+  [data-tabs] > section { scroll-margin-top: 56px; }
+  .shrines-all li:last-child { grid-column: 1 / -1; justify-self: center; width: 48%; }
   [data-tabs] > .section { padding-block: 30px 44px; }
   [data-tabs] .rule-top > .wrap::before, .rule-top > .wrap::before { display: none; }
   .rule-top { padding-top: 0; }

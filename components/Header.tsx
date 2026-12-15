@@ -29,7 +29,7 @@ export function Header({ katha }: { katha: boolean }) {
   const ours = mandirNav.some((l) => l.href === path);
   return (
     <>
-      <header className="header">
+      <header className="header" onBlur={(e) => { if (open && e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}>
         <div className="wrap header-bar">
           <Link href="/" className="brand" aria-label={`${mandir.fullName}, home`}>
             <Image src="/brand/logo.png" alt="" width={84} height={58} unoptimized loading="eager" />

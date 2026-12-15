@@ -41,7 +41,7 @@ Set `RESEND_API_KEY` and `RESEND_FROM` (see `.env.example`). Without them the fo
 3. The names on the Durga Maa, Mataji and Lakshmi Narayan photographs.
 4. The first-visit guidance on `/visit`, which is general mandir etiquette.
 5. Festival dates, which follow the New Delhi panchang.
-6. Senior home: the announcement says 11 floors above ground but describes ten, and gives no year for the 10 November meeting.
+6. Senior home: the announcement says 11 floors above ground but describes ten (the site gives no total), and gives no year for the 10 November meeting.
 7. Consent before using the food seva photographs that show children. They are not on the site.
 
 ## Sources

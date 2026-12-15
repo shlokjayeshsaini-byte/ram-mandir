@@ -24,11 +24,18 @@ export function Week({ builtOn }: { builtOn: string }) {
   );
 }
 
+/** Nairobi date and time, to the minute: 2027-01-14T18:30 */
+const nairobiNow = () => new Date(Date.now() + 3 * 3_600_000).toISOString().slice(0, 16);
+
+/** The next thing on: the Katha first, and nothing that has already finished. */
 export function TodayLine({ builtOn }: { builtOn: string }) {
-  const today = useSyncExternalStore(never, nairobiToday, () => builtOn);
-  const offset = [0, 1, 2, 3, 4, 5, 6].find((n) => entriesOn(addDays(today, n)).length) ?? 0;
-  const iso = addDays(today, offset);
-  const e = entriesOn(iso)[0];
-  if (!e) return null;
-  return <p className="today-line"><b>{offset === 0 ? "Today" : offset === 1 ? "Tomorrow" : say(iso, { weekday: "long" })}</b><Link href={e.href}>{e.name}</Link>{e.time ? <span>{e.time}</span> : null}</p>;
+  const now = useSyncExternalStore(never, nairobiNow, () => `${builtOn}T00:00`);
+  const today = now.slice(0, 10);
+  for (let n = 0; n < 8; n++) {
+    const iso = addDays(today, n);
+    const left = entriesOn(iso).filter((x) => n > 0 || !x.end || x.end > now.slice(11));
+    const e = left.find((x) => x.kind === "katha") ?? left.find((x) => x.time) ?? left[0];
+    if (e) return <p className="today-line"><b>{n === 0 ? "Today" : n === 1 ? "Tomorrow" : say(iso, { weekday: "long" })}</b><Link href={e.href}>{e.name}</Link>{e.time ? <span>{e.time}</span> : null}</p>;
+  }
+  return null;
 }
