@@ -47,3 +47,7 @@ srmnairobi.com (home, about, gallery, donation) and the printed Ram Katha invita
 
 Old addresses `/about-temple`, `/donation` and `/live` redirect to the new pages.
 Fonts: Rozha One and Mukta, SIL Open Font License.
+
+## Deploy
+
+Pushing to `main` deploys to production on Vercel (team suka2, project ram-mandir): https://ram-mandir-swart.vercel.app
