@@ -4,6 +4,7 @@ export const topics = [
   "Visiting the mandir",
   "Ram Katha, January 2027",
   "Retirement home",
+  "Yoga, Reiki and community events",
   "Satsang or puja at home",
   "Halls",
   "Volunteering and seva",

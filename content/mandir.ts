@@ -12,16 +12,16 @@ export const weekly: { day: number; dayName: string; name: string; detail: strin
  * 2027 dates follow the New Delhi panchang. `on` is used for sorting and for
  * hiding past festivals; `date` is what visitors read.
  */
-export const festivals: { name: string; date: string; on: string; note: string }[] = [
+export const festivals: { name: string; date: string; on: string; from?: string; to?: string; note: string }[] = [
   { name: "Makar Sankranti", date: "14 January 2027", on: "2027-01-14", note: "The sun turns north. The first evening of the Ram Katha falls on the same day." },
   { name: "Maha Shivratri", date: "6 March 2027", on: "2027-03-06", note: "The night of Lord Shiva." },
   { name: "Holi", date: "22 March 2027", on: "2027-03-22", note: "Holika Dahan is the evening before, 21 March." },
   { name: "Ram Navmi", date: "15 April 2027", on: "2027-04-15", note: "The birth of Lord Ram." },
   { name: "Hanuman Jayanti", date: "20 April 2027", on: "2027-04-20", note: "The birth of Hanumanji." },
-  { name: "Janmashtami", date: "24 to 25 August 2027", on: "2027-08-25", note: "Midnight celebration of the birth of Lord Krishna." },
-  { name: "Navratri", date: "From 30 September 2027", on: "2027-10-08", note: "Nine nights, held in the Ram Krishna Hall." },
+  { name: "Janmashtami", date: "24 to 25 August 2027", on: "2027-08-25", from: "2027-08-24", note: "Midnight celebration of the birth of Lord Krishna." },
+  { name: "Navratri", date: "From 30 September 2027", on: "2027-10-08", from: "2027-09-30", note: "Nine nights, held in the Ram Krishna Hall." },
   { name: "Dussehra", date: "9 October 2027", on: "2027-10-09", note: "Devotees dress as Ram, Laxman and Hanumanji." },
-  { name: "Diwali and New Year", date: "29 October 2027", on: "2027-10-30", note: "The festival of lights, then the Hindu new year." },
+  { name: "Diwali and New Year", date: "29 October 2027", on: "2027-10-30", from: "2027-10-29", to: "2027-10-29", note: "The festival of lights, then the Hindu new year." },
 ];
 
 export const deities = [

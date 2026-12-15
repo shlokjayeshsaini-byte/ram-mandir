@@ -23,6 +23,7 @@ export default function Programmes() {
           <h2>Every week</h2>
           <Weekly />
           <p className="after">For this week&apos;s start times, <Link href="/visit#contact">write to the mandir</Link>.</p>
+          <p><Link href="/community-events#calendar">Open the calendar</Link></p>
           <h3>Satsang at your home</h3>
           <p>The Stri Sabha also holds satsangs at the homes of devotees on request. <Link href="/visit#contact">Ask for a satsang</Link></p>
         </div>

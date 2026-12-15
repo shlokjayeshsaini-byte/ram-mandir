@@ -16,8 +16,10 @@ pnpm import:photos   # copy the photographs from the old site
 | To change | Edit |
 | --- | --- |
 | Address, phone, darshan hours, donation details | `content/site.ts` |
-| Ram Katha and retirement home | `content/katha.ts` |
+| Ram Katha | `content/katha.ts` |
+| Retirement home project | `content/retirement-home.ts` |
 | Weekly programmes, festivals, history, deities | `content/mandir.ts` |
+| Community events and the calendar | `content/events.ts` |
 | Photographs | `content/photos.ts`, files in `public/media/` |
 | Colours and type | top of `app/globals.css` |
 
@@ -37,6 +39,7 @@ Set `RESEND_API_KEY` and `RESEND_FROM` (see `.env.example`). Without them the fo
 2. Darshan and aarti hours, and start times for the weekly satsangs. The old site gives none.
 3. Visitor guidance on `/visit`. It is general mandir etiquette, not the mandir's own published rules.
 4. Festival dates. They follow the New Delhi panchang.
+5. Retirement home: the announcement says 11 floors above ground but describes ten, and gives no year for the 10 November meeting.
 
 ## Sources
 

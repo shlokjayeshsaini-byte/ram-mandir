@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { giving, mandir } from "@/content/site";
 import { retirementHome } from "@/content/katha";
 import { Bank, Mpesa } from "@/components/Giving";
@@ -22,7 +23,9 @@ export default function Donate() {
       </div></section>
       <section className="cause"><div className="wrap cause-grid">
         <h2>{retirementHome.title}</h2>
-        <div><p className="lead">The proposed first-ever Mega Community Retirement Home, within the Ram Mandir premises in Parklands.</p><p>{retirementHome.line} {retirementHome.close}</p></div>
+        <div><p className="lead">The proposed first-ever Mega Community Retirement Home, within the Ram Mandir premises in Parklands.</p><p>{retirementHome.line} {retirementHome.close}</p>
+            <p>It will have 42 free beds for elders who cannot afford the cost, 142 more beds, and a hospital. The estimated cost is KES 1 billion.</p>
+            <Link className="btn btn-gold" href="/retirement-home">See the plans</Link></div>
       </div></section>
     </>
   );

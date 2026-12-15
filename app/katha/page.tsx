@@ -56,6 +56,8 @@ export default function KathaPage() {
             <h3>{retirementHome.milestone}</h3>
             <p className="lead">{retirementHome.body}</p>
             <p>{retirementHome.line} {retirementHome.close}</p>
+            <p>It will have 42 free beds for elders who cannot afford the cost, 142 more beds, and a hospital. The estimated cost is KES 1 billion.</p>
+            <Link className="btn btn-gold" href="/retirement-home">See the plans</Link>
           </div>
         </div>
       </section>

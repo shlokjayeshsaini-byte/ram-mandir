@@ -42,8 +42,10 @@ export const giving = {
 };
 
 export const nav = [
-  { href: "/about", label: "About" },
+  { href: "/retirement-home", label: "Senior home" },
+  { href: "/community-events", label: "Community events" },
   { href: "/programmes", label: "Programmes" },
+  { href: "/about", label: "About" },
   { href: "/gallery", label: "Gallery" },
   { href: "/visit", label: "Visit" },
 ];

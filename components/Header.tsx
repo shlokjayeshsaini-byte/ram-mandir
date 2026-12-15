@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -29,8 +30,8 @@ export function Header({ katha }: { katha: boolean }) {
     <header className="header">
       <div className="wrap header-bar">
         <Link href="/" className="brand" aria-label={`${mandir.fullName}, home`}>
-          <span lang="hi" className="brand-hi">{mandir.hindi}</span>
-          <span className="brand-en">{mandir.fullName}</span>
+          <Image src="/brand/logo.png" alt="" width={72} height={52} unoptimized loading="eager" />
+          <span><span className="brand-en">{mandir.name}</span><span>Hindu temple, Nairobi</span></span>
         </Link>
         <button ref={button} type="button" className="menu-button" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
           {open ? "Close" : "Menu"}

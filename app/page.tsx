@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { katha, kathaIsOn, retirementHome } from "@/content/katha";
 import { deities } from "@/content/mandir";
+import { community } from "@/content/events";
 import { mandir } from "@/content/site";
 import { photo } from "@/lib/photos";
 import { KathaHero } from "@/components/KathaHero";
@@ -30,7 +31,8 @@ export default function Home() {
           <div>
             <p className="lead">{on ? retirementHome.body : "The proposed first-ever Mega Community Retirement Home, within the Ram Mandir premises in Parklands."}</p>
             <p>{retirementHome.line} {retirementHome.close}</p>
-            <Link className="btn btn-gold" href="/donate">Donate</Link>
+            <p>It will have 42 free beds for elders who cannot afford the cost, 142 more beds, and a hospital. The estimated cost is KES 1 billion.</p>
+            <Link className="btn btn-gold" href="/retirement-home">See the plans</Link>
           </div>
         </div>
       </section>
@@ -49,6 +51,21 @@ export default function Home() {
           <h2 className={on ? "spaced" : undefined}>Every week at the mandir</h2>
           <Weekly />
           <p className="after"><Link href="/programmes">All programmes and festivals</Link></p>
+        </div>
+      </section>
+
+      <section className="section tint">
+        <div className="wrap">
+          <h2>Free for the community</h2>
+          <ul className="free">
+            {community.map((c) => (
+              <li key={c.slug}>
+                <Image src={c.poster} alt="" width={c.width} height={c.height} sizes="160px" />
+                <div><h3>{c.name}</h3><p className="when">{c.when}</p><p>{c.time}</p><p>With {c.by}</p><p><Link href={`/community-events#${c.slug}`} aria-label={`Details of the ${c.name.toLowerCase()}`}>Details</Link></p></div>
+              </li>
+            ))}
+          </ul>
+          <div className="actions"><Link className="btn" href="/community-events#calendar">Open the calendar</Link></div>
         </div>
       </section>
 
