@@ -1,16 +1,20 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { katha, kathaIsOn, retirementHome } from "@/content/katha";
-import { deities } from "@/content/mandir";
+import { katha, kathaIsOn } from "@/content/katha";
 import { community } from "@/content/events";
 import { mandir } from "@/content/site";
-import { photo } from "@/lib/photos";
-import { KathaHero } from "@/components/KathaHero";
-import { MandirHero } from "@/components/MandirHero";
-import { Weekly } from "@/components/Weekly";
+import { hall, janmashtami, kitchen, krishna, pot, shrines, sunderkand, temple } from "@/content/photos";
+import { builtOn } from "@/lib/today";
+import { Building } from "@/components/Building";
+import { Darshan } from "@/components/Darshan";
+import { GetAppCard } from "@/components/GetApp";
 import { Festivals } from "@/components/Festivals";
 import { Mpesa } from "@/components/Giving";
+import { KathaBand } from "@/components/KathaBand";
+import { Pic } from "@/components/Pic";
+import { Viewer } from "@/components/Viewer";
+import { TodayLine, Week } from "@/components/Week";
 
 export function generateMetadata(): Metadata {
   if (!kathaIsOn()) return { alternates: { canonical: "/" } };
@@ -20,97 +24,129 @@ export function generateMetadata(): Metadata {
 
 export default function Home() {
   const on = kathaIsOn();
-  const seva = photo("seva-2.jpg");
+  const today = builtOn();
   return (
     <>
-      {on ? <KathaHero /> : <MandirHero />}
+      <section className={on ? "hero" : "hero hero-tall"}>
+        <div className="wrap hero-copy">
+          <p lang="hi" className="hero-hi">जय श्री राम</p>
+          <h1>Shree Ram Mandir</h1>
+          <p className="lead">At the heart of Nairobi&apos;s Hindu community since 1919.</p>
+          <div className="actions">
+            <Link className="btn" href="/visit">Plan your visit</Link>
+            <a className="btn btn-line wide" href={`tel:${mandir.phone.replace(/\s/g, "")}`}>Call {mandir.phoneLocal}</a>
+          </div>
+          <TodayLine builtOn={today} />
+        </div>
+        <div className="hero-scene">
+          <span className="sun" />
+          <Image src={temple.src} alt={temple.alt} width={temple.width} height={temple.height} sizes="(max-width: 760px) 210vw, 100vw" preload />
+        </div>
+      </section>
 
-      <section className="cause">
-        <div className="wrap cause-grid">
-          <h2>{retirementHome.title}</h2>
+      {on ? <KathaBand /> : null}
+
+      <GetAppCard />
+
+      <nav className="tiles" aria-label="Explore the mandir"><div className="wrap">
+        {([["/darshan", "Darshan", shrines.durga.src], ["/community-events", "Calendar", janmashtami.src], ["/retirement-home", "Senior home", sunderkand.src], ["/gallery", "Photos", krishna.src], ["/seva", "Seva", kitchen.src], ["/about", "History", hall.src]] as const).map(([href, label, src]) => (
+          <Link key={href} href={href}><Image src={src} alt="" width={300} height={220} sizes="46vw" /><span>{label}</span></Link>
+        ))}
+      </div></nav>
+
+      <Darshan />
+
+      <section className="section shrine-section wide">
+        <div className="wrap">
+          <Viewer arches className="shrines" shots={[shrines.radhaKrishna, shrines.durga, shrines.hanuman, shrines.lakshmi]} sizes="(max-width: 760px) 46vw, 300px" />
+        </div>
+      </section>
+
+      <section className="inside wide">
+        <Pic shot={hall} sizes="100vw" />
+        <div className="wrap inside-copy">
+          <h2>Everyone is welcome inside</h2>
           <div>
-            <p className="lead">{on ? retirementHome.body : "The proposed first-ever Mega Community Retirement Home, within the Ram Mandir premises in Parklands."}</p>
-            <p>{retirementHome.line} {retirementHome.close}</p>
-            <p>It will have 42 free beds for elders who cannot afford the cost, 142 more beds, and a hospital. The estimated cost is KES 1 billion.</p>
-            <Link className="btn btn-gold" href="/retirement-home">See the plans</Link>
+            <p className="lead">Come to pray, to sit quietly, or just to see. You do not need to be Hindu, and you do not need to know what to do.</p>
+            <div className="actions"><Link className="btn" href="/visit#first">What to expect on your first visit</Link></div>
           </div>
         </div>
       </section>
 
       <section className="section">
-        <div className="wrap">
-          {on ? (
-            <div className="welcome">
-              <p lang="hi" className="welcome-hi">{mandir.hindi}</p>
-              <div>
-                <h2>Welcome to Shree Ram Mandir, Nairobi</h2>
-                <p>The mandir began with a foundation stone laid in Eastleigh in 1919. Today it stands on 16 pillars on Bhanderi Road in Parklands. <Link href="/about">Read its history</Link></p>
-              </div>
-            </div>
-          ) : null}
-          <h2 className={on ? "spaced" : undefined}>Every week at the mandir</h2>
-          <Weekly />
-          <p className="after"><Link href="/programmes">All programmes and festivals</Link></p>
-        </div>
-      </section>
-
-      <section className="section tint">
-        <div className="wrap">
-          <h2>Free for the community</h2>
-          <ul className="free">
-            {community.map((c) => (
-              <li key={c.slug}>
-                <Image src={c.poster} alt="" width={c.width} height={c.height} sizes="160px" />
-                <div><h3>{c.name}</h3><p className="when">{c.when}</p><p>{c.time}</p><p>With {c.by}</p><p><Link href={`/community-events#${c.slug}`} aria-label={`Details of the ${c.name.toLowerCase()}`}>Details</Link></p></div>
-              </li>
-            ))}
-          </ul>
-          <div className="actions"><Link className="btn" href="/community-events#calendar">Open the calendar</Link></div>
-        </div>
-      </section>
-
-      <section className="deities">
-        <div className="wrap">
-          <h2>Darshan</h2>
-          <ul>{deities.map((d) => <li key={d}>{d}</li>)}</ul>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className={seva ? "wrap split" : "wrap narrow"}>
+        <div className="wrap days">
           <div>
-            <h2>Food for 2,000 children in a day</h2>
-            <p className="lead">On 12 January 2026, volunteers at the mandir prepared a food donation for 2,000 children.</p>
-            <p>It is an old habit here. At the Eastleigh temple around 500 children were fed every Sunday. The mandir also regularly donates food, milk, medicines and other essentials.</p>
-            <p><Link href="/visit#contact">Volunteer for seva</Link></p>
+            <h2>What&apos;s on this week</h2>
+            <Week builtOn={today} />
+            <div className="actions"><Link className="btn" href="/community-events#calendar">Open the calendar</Link></div>
           </div>
-          {seva ? <Image src={seva.src} alt={seva.alt} width={seva.width} height={seva.height} sizes="(max-width: 860px) 90vw, 600px" /> : null}
+          <div className="days-photos">
+            <Pic shot={sunderkand} sizes="(max-width: 900px) 92vw, 560px" />
+            <ul className="free">
+              {community.map((c) => (
+                <li key={c.slug}>
+                  <Link href={`/community-events#${c.slug}`}>
+                    <Image src={c.poster} alt="" width={c.width} height={c.height} sizes="200px" />
+                    <span><b>{c.name}</b>{c.when}<br />{c.time}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
 
-      <section className="section tint">
+      <section className="home-band">
+        <div className="wrap home-grid">
+          <div>
+            <h2>A home for our elders</h2>
+            <p className="lead">We plan to build the first community retirement home of its kind in the region, right beside the mandir.</p>
+            <dl className="big-facts">
+              <div><dt>beds completely free, for elders who cannot afford to pay</dt><dd>42</dd></div>
+              <div><dt>more beds, in one-bed and two-bed rooms</dt><dd>142</dd></div>
+            </dl>
+            <p>There will be a hospital, a temple, a library and a cinema in the same building. The estimated cost is KES 1 billion.</p>
+            <div className="actions"><Link className="btn btn-gold" href="/retirement-home">See the plans</Link><Link className="btn btn-ghost" href="/retirement-home#support">Help to build it</Link></div>
+          </div>
+          <Building />
+        </div>
+      </section>
+
+      <section className="festival wide">
+        <Pic shot={janmashtami} sizes="100vw" />
         <div className="wrap">
-          <h2>Next festivals</h2>
+          <p className="caption">Janmashtami at the mandir, 2026</p>
+          <h2>Festivals to look forward to</h2>
           <Festivals limit={3} />
+          <div className="actions"><Link className="btn btn-line" href="/community-events#festivals">All festivals in 2027</Link><Link className="btn btn-line" href="/gallery">See more photos</Link></div>
         </div>
       </section>
 
-      <section className="section">
-        <div className="wrap split">
+      <section className="section wide">
+        <div className="wrap seva">
+          <Pic shot={kitchen} sizes="(max-width: 900px) 92vw, 620px" className="seva-a" />
+          <Pic shot={pot} sizes="(max-width: 900px) 60vw, 380px" className="seva-b" />
+          <div>
+            <h2>2,000 children fed in a day</h2>
+            <p className="lead">On 12 January 2026 our volunteers cooked a meal for 2,000 children. The kitchen always has room for another pair of hands.</p>
+            <div className="actions"><Link className="btn" href="/seva">Join the seva</Link></div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section give-home wide">
+        <div className="wrap give-grid">
+          <Pic shot={krishna} sizes="(max-width: 900px) 92vw, 420px" />
           <div>
             <h2>Support the mandir</h2>
-            <p className="lead">Give by M-Pesa from your phone, or by bank transfer.</p>
             <Mpesa />
-            <p className="after"><Link href="/donate">Bank details and other ways to donate</Link></p>
+            <p><Link href="/donate">Bank details, and giving from abroad</Link></p>
           </div>
           <div>
             <h2>Find us</h2>
             <p className="lead">{mandir.street}, {mandir.city}</p>
-            <p>The mandir has two levels of underground parking at the Ram Krishna Hall.</p>
-            <div className="actions">
-              <a className="btn" href={mandir.mapUrl}>Open in Google Maps</a>
-              <Link className="btn btn-line" href="/visit">Plan your visit</Link>
-            </div>
+            <p>There are two levels of underground parking.</p>
+            <div className="actions"><a className="btn" href={mandir.mapUrl}>Open in Google Maps</a><a className="btn btn-line" href={`tel:${mandir.phone.replace(/\s/g, "")}`}>Call {mandir.phoneLocal}</a></div>
           </div>
         </div>
       </section>

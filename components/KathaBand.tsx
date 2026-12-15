@@ -1,0 +1,38 @@
+import Image from "next/image";
+import Link from "next/link";
+import { katha } from "@/content/katha";
+import { SITE_URL } from "@/content/site";
+import { Countdown } from "./Countdown";
+import { Diyas } from "./Diyas";
+import { ShareWhatsApp } from "./Share";
+
+export function KathaBand({ page = false }: { page?: boolean }) {
+  const H = page ? "h1" : "h2";
+  return (
+    <section className={page ? "katha katha-page" : "katha"} aria-labelledby="katha-title">
+      <div className="wrap katha-grid">
+        <div>
+          <H id="katha-title">{katha.title}</H>
+          <p className="katha-by">by {katha.speaker}</p>
+          <p className="katha-dates"><span>14 to 20</span> January 2027</p>
+          <dl className="katha-facts">
+            <div><dt>Time</dt><dd>{katha.time}</dd><dd>{katha.after}</dd></div>
+            <div><dt>Venue</dt><dd>{katha.venue}</dd><dd>{katha.venueAddress}</dd></div>
+          </dl>
+          <div className="actions">
+            {page ? null : <Link className="btn btn-gold" href="/katha">See the invitation</Link>}
+            <a className={page ? "btn btn-gold" : "btn btn-ghost"} href="/calendar/ram-katha.ics" download>Add to my calendar</a>
+            <ShareWhatsApp className="btn btn-ghost" text={`${katha.title} by ${katha.speaker}. ${katha.dates}, ${katha.time}, ${katha.venue}, ${katha.venueAddress}. ${katha.welcome}. ${SITE_URL}/katha`} />
+          </div>
+        </div>
+        <a className="poster" href={katha.flyer} aria-label="Open the invitation full size">
+          <Image src={katha.flyer} alt="Invitation to the Shree Ramcharit Manas Katha by Pujya Bhaishri Rameshbhai Oza, presented by the Kenya Hindu Community" width={864} height={1152} sizes="(max-width: 900px) 86vw, 460px" quality={90} />
+        </a>
+        <div className="katha-nights">
+          <Countdown startsAt={katha.startsAt} endsAt={katha.endsAt} />
+          <Diyas />
+        </div>
+      </div>
+    </section>
+  );
+}

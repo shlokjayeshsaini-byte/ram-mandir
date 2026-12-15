@@ -1,0 +1,51 @@
+"use client";
+import Image from "next/image";
+import Link from "next/link";
+import { useEffect, useState, useSyncExternalStore } from "react";
+import { nativeApp } from "@/content/app";
+
+type InstallEvent = Event & { prompt: () => Promise<void> };
+let saved: InstallEvent | null = null;
+const listeners = new Set<() => void>();
+const subscribe = (cb: () => void) => { listeners.add(cb); return () => { listeners.delete(cb); }; };
+
+/** Registers the service worker and keeps Android's install prompt for later. */
+export function AppSetup() {
+  useEffect(() => {
+    const keep = (e: Event) => { e.preventDefault(); saved = e as InstallEvent; listeners.forEach((l) => l()); };
+    const done = () => { saved = null; listeners.forEach((l) => l()); };
+    addEventListener("beforeinstallprompt", keep);
+    addEventListener("appinstalled", done);
+    if ("serviceWorker" in navigator && process.env.NODE_ENV === "production") navigator.serviceWorker.register("/sw.js").catch(() => {});
+    return () => { removeEventListener("beforeinstallprompt", keep); removeEventListener("appinstalled", done); };
+  }, []);
+  return null;
+}
+
+const ua = () => navigator.userAgent;
+const device = () => (/iPhone|iPad|iPod/.test(ua()) || (/Macintosh/.test(ua()) && navigator.maxTouchPoints > 1) ? "ios" : /Android/.test(ua()) ? "android" : "other");
+
+export function GetAppButton({ className = "btn" }: { className?: string }) {
+  const ready = useSyncExternalStore(subscribe, () => saved, () => null);
+  const kind = useSyncExternalStore(subscribe, device, () => "other");
+  const store = kind === "ios" ? nativeApp.appStoreUrl : kind === "android" ? nativeApp.playStoreUrl : null;
+  if (store) return <a className={className} href={store}>Get the app</a>;
+  if (ready) return <button type="button" className={className} onClick={() => { void ready.prompt(); }}>Install the app</button>;
+  return <Link className={className} href="/app">Get the app</Link>;
+}
+
+/** Shown on phones only, and never inside the installed app. */
+export function GetAppCard() {
+  const [shut, setShut] = useState(false);
+  if (shut) return null;
+  return (
+    <aside className="get-app" aria-label="Get the app">
+      <div className="wrap">
+        <Image src="/icons/icon-192.png" alt="" width={64} height={64} />
+        <p><b>Keep the mandir on your phone</b>Calendar, darshan and photos, one tap away.</p>
+        <GetAppButton />
+        <button type="button" className="get-app-no" onClick={() => setShut(true)}>Not now</button>
+      </div>
+    </aside>
+  );
+}

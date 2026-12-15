@@ -15,11 +15,9 @@ export const mandir = {
   country: "Kenya",
   poBox: "P.O. Box 66566-00800, Nairobi",
   email: "info@srmnairobi.com",
-  /**
-   * The old site shows "+254 - 976 206 292", which is not a valid Kenyan
-   * prefix. Put the correct number here, e.g. "+254 7XX XXX XXX".
-   */
-  phone: null as string | null,
+  /** Office number printed on the mandir's 2024 and 2025 posters. */
+  phone: "+254 796 206 292",
+  phoneLocal: "0796 206 292",
   /** e.g. [{ label: "Morning", time: "6:30 am to 12:00 noon" }] */
   darshanHours: null as { label: string; time: string }[] | null,
   facebook: "https://www.facebook.com/ShreeRamMandirNairobi",
@@ -41,11 +39,17 @@ export const giving = {
   ],
 };
 
+/** At most five, in plain words. Everything else sits under "Our mandir". */
 export const nav = [
-  { href: "/retirement-home", label: "Senior home" },
+  { href: "/katha", label: "Ram Katha" },
   { href: "/community-events", label: "Community events" },
-  { href: "/programmes", label: "Programmes" },
-  { href: "/about", label: "About" },
-  { href: "/gallery", label: "Gallery" },
+  { href: "/retirement-home", label: "Senior home" },
+  { href: "/about", label: "Our mandir" },
   { href: "/visit", label: "Visit" },
+];
+export const mandirNav = [
+  { href: "/about", label: "History" },
+  { href: "/darshan", label: "Darshan" },
+  { href: "/seva", label: "Seva" },
+  { href: "/gallery", label: "Photos" },
 ];

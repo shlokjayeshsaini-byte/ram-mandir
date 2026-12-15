@@ -36,8 +36,11 @@ export const history: { when: string; title: string; text: string }[] = [
   { when: "28 July 1993", title: "A new site in Parklands", text: "The mandir bought its present site that year, and the Kumbh Pooja was performed there." },
   { when: "21 February 1994", title: "The move", text: "The temple moved to Parklands under the chairmanship of Shri Pravinbhai Dodhia (Batukbhai). Pranpratishtha was performed the next day." },
   { when: "9 November 1997", title: "Ram Krishna Hall and Vivek Kutir", text: "Both were officially opened." },
+  { when: "9 December 2001", title: "A foundation stone for Lord Ayyappa", text: "Members of the Sri Ayyappa Seva Samaj asked the mandir for a place to build their temple after a Hanuman Chalisa evening, and the mandir agreed at once. The foundation stone was laid within the mandir grounds." },
   { when: "21 April 2002", title: "The present temple opens", text: "The Stri Sabha performed the door opening of the renovated temple. It stands on 16 pillars, and families of devotees and well-wishers performed the pillar ceremonies." },
   { when: "26 May 2002", title: "The Ayyappa temple", text: "Pranpratishtha of the Lord Ayyappa temple, beside the Havan Kund. The mandir's records describe it as the first of its kind on the African continent." },
+  { when: "January 2024", title: "Celebrating with Ayodhya", text: "Three days of celebration in Parklands marked the opening of the Ram temple in Ayodhya. Dr Umesh Saini, a trustee, was installed as chairman of the mandir." },
+  { when: "December 2025", title: "Diwali recognised by the world", text: "India's Minister of State for External Affairs, Kirti Vardhan Singh, joined celebrations at the mandir to mark UNESCO's recognition of Diwali as part of the heritage of humanity." },
 ];
 
 export const founders = [
@@ -56,5 +59,6 @@ export const places = [
   { name: "Ram Krishna Hall", text: "A large hall for functions and for Navratri, with a fully equipped modern kitchen and two levels of underground parking." },
   { name: "First-floor hall", text: "A smaller hall, on the same floor as the residences for priests and visiting sages." },
   { name: "Havan Kund", text: "The place of the sacred fire, beside the Ayyappa temple." },
+  { name: "Sri Ayyappa temple", text: "A temple to Lord Ayyappa within the mandir grounds, with its own daily poojas, run by the Sri Ayyappa Seva Samaj." },
   { name: "Vivek Kutir", text: "Opened together with the Ram Krishna Hall in 1997." },
 ];

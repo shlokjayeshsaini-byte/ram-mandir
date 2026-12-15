@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { giving, mandir } from "@/content/site";
-import { retirementHome } from "@/content/katha";
+import { krishna } from "@/content/photos";
 import { Bank, Mpesa } from "@/components/Giving";
 import { PageHead } from "@/components/PageHead";
 
@@ -10,23 +10,13 @@ export const metadata: Metadata = { title: "Donate", description: `Donate to Shr
 export default function Donate() {
   return (
     <>
-      <PageHead title="Donate" lead="Your gift supports the mandir, its seva and the proposed retirement home in Parklands." />
-      <section className="section"><div className="wrap">
-        <div className="split give">
-          <div>
-            <Mpesa />
-            <div className="ussd"><h3>Without the M-Pesa menu</h3><p>On {giving.ussd.networks}, dial <strong>{giving.ussd.code}</strong>. {giving.ussd.step}.</p></div>
-          </div>
-          <Bank />
-        </div>
-        <p className="after">For a receipt or to say what your gift is for, email <a href={`mailto:${mandir.email}`}>{mandir.email}</a>. Check that the name shown is Shree Ram Mandir before you confirm a payment.</p>
-      </div></section>
-      <section className="cause"><div className="wrap cause-grid">
-        <h2>{retirementHome.title}</h2>
-        <div><p className="lead">The proposed first-ever Mega Community Retirement Home, within the Ram Mandir premises in Parklands.</p><p>{retirementHome.line} {retirementHome.close}</p>
-            <p>It will have 42 free beds for elders who cannot afford the cost, 142 more beds, and a hospital. The estimated cost is KES 1 billion.</p>
-            <Link className="btn btn-gold" href="/retirement-home">See the plans</Link></div>
-      </div></section>
+      <PageHead title="Donate" lead="Your gift keeps the lamps lit, the kitchen cooking, and helps us build a home for our elders." shot={krishna} sections={[["kenya", "From Kenya"], ["abroad", "From abroad"]]} />
+      <section className="section"><div className="wrap split">
+        <div id="kenya"><h2>From Kenya</h2><Mpesa /><h3 className="gap-t">Or dial {giving.ussd.code}</h3><p>On {giving.ussd.networks}. {giving.ussd.step}.</p></div>
+        <div id="abroad"><h2>From abroad</h2><Bank /></div>
+      </div>
+      <div className="wrap"><p className="gap-t">Before you confirm, check that the name shown is Shree Ram Mandir. For a receipt, or to say what your gift is for, call {mandir.phoneLocal} or email <a href={`mailto:${mandir.email}`}>{mandir.email}</a>.</p></div></section>
+      <section className="home-band"><div className="wrap band-split"><h2>A home for our elders</h2><div><p className="lead">42 free beds, 142 more beds and a hospital, beside the mandir. The estimated cost is KES 1 billion.</p><div className="actions"><Link className="btn btn-gold" href="/retirement-home">See the plans</Link></div></div></div></section>
     </>
   );
 }

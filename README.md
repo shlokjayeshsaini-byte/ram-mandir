@@ -8,7 +8,6 @@ Website of Shree Ram Mandir, Bhanderi Road, Parklands, Nairobi. Next.js 16, Type
 pnpm install
 pnpm dev             # http://localhost:3000
 pnpm build           # production build
-pnpm import:photos   # copy the photographs from the old site
 ```
 
 ## Change the content
@@ -17,17 +16,19 @@ pnpm import:photos   # copy the photographs from the old site
 | --- | --- |
 | Address, phone, darshan hours, donation details | `content/site.ts` |
 | Ram Katha | `content/katha.ts` |
-| Retirement home project | `content/retirement-home.ts` |
-| Weekly programmes, festivals, history, deities | `content/mandir.ts` |
+| Senior home project | `content/retirement-home.ts` |
 | Community events and the calendar | `content/events.ts` |
-| Photographs | `content/photos.ts`, files in `public/media/` |
+| Weekly satsangs, festivals, history, deities | `content/mandir.ts` |
+| Trustees | `content/people.ts` |
+| Photographs | `content/photos.ts`, files in `public/media/`, sizes in `content/photo-sizes.json` |
+| App Store and Google Play links | `content/app.ts` |
 | Colours and type | top of `app/globals.css` |
 
-The Ram Katha leads the home page until midnight on 20 January 2027. After that the mandir takes over the home page by itself.
+The Ram Katha leads the home page until the night of 20 January 2027, then steps back by itself.
 
-## Photographs
+## The phone app
 
-The old site's photographs are listed in `content/photos.ts` but are not in this repository yet. Run `pnpm import:photos` while the old site is still online and commit `public/media/`. If the old site refuses, the script lists each address to save by hand. Gallery pictures appear as soon as the files exist.
+Phones can install the site today. The native app reads `/api/app`, which is built from the same files. See `docs/APP.md`.
 
 ## Contact form
 
@@ -35,18 +36,19 @@ Set `RESEND_API_KEY` and `RESEND_FROM` (see `.env.example`). Without them the fo
 
 ## To confirm with the committee
 
-1. Phone number. The old site shows +254 976 206 292, which is not a valid Kenyan prefix, so no number is shown.
-2. Darshan and aarti hours, and start times for the weekly satsangs. The old site gives none.
-3. Visitor guidance on `/visit`. It is general mandir etiquette, not the mandir's own published rules.
-4. Festival dates. They follow the New Delhi panchang.
-5. Retirement home: the announcement says 11 floors above ground but describes ten, and gives no year for the 10 November meeting.
+1. Darshan and aarti hours, and start times for the weekly satsangs.
+2. The full list of trustees. Three are shown.
+3. The names on the Durga Maa, Mataji and Lakshmi Narayan photographs.
+4. The first-visit guidance on `/visit`, which is general mandir etiquette.
+5. Festival dates, which follow the New Delhi panchang.
+6. Senior home: the announcement says 11 floors above ground but describes ten, and gives no year for the 10 November meeting.
+7. Consent before using the food seva photographs that show children. They are not on the site.
 
 ## Sources
 
-srmnairobi.com (home, about, gallery, donation) and the printed Ram Katha invitation. The old donation page has the account name and number the wrong way round; the invitation confirms the order used here.
+srmnairobi.com, the Ram Katha invitation, the mandir's printed posters (office number 0796 206 292), the mandir's New Year announcement, ayyappakenya.org, the Hindu Council of Kenya newsletter of July 2024, People Daily of 25 January 2024, and the High Commission of India in Nairobi (December 2025 visit).
 
-Old addresses `/about-temple`, `/donation` and `/live` redirect to the new pages.
-Fonts: Rozha One and Mukta, SIL Open Font License.
+Fonts: Tiro Devanagari Hindi and Mukta, SIL Open Font License.
 
 ## Deploy
 

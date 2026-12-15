@@ -1,34 +1,22 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { albums } from "@/content/photos";
 import { mandir } from "@/content/site";
-import { readyPhotos } from "@/lib/photos";
+import { MandirNav } from "@/components/MandirNav";
 import { PageHead } from "@/components/PageHead";
+import { PageTabs } from "@/components/PageTabs";
+import { Viewer } from "@/components/Viewer";
 
-export const metadata: Metadata = { title: "Gallery", description: "Photographs of darshan, festivals and seva at Shree Ram Mandir, Nairobi.", alternates: { canonical: "/gallery" } };
+export const metadata: Metadata = { title: "Photos", description: "Photographs of darshan, festivals and seva at Shree Ram Mandir, Nairobi.", alternates: { canonical: "/gallery" } };
 
 export default function Gallery() {
-  const all = readyPhotos();
-  const albums = [...new Set(all.map((p) => p.album))].filter((a) => a !== "History");
   return (
     <>
-      <PageHead title="Gallery" lead="Darshan, festivals and seva at the mandir." />
-      {albums.length ? albums.map((a) => (
-        <section className="section album" key={a}>
-          <div className="wrap">
-            <h2>{a}</h2>
-            <div className="photos">
-              {all.filter((p) => p.album === a).map((p) => (
-                <a key={p.file} href={p.src}><Image src={p.src} alt={p.alt} width={p.width} height={p.height} sizes="(max-width: 600px) 90vw, 400px" /></a>
-              ))}
-            </div>
-          </div>
-        </section>
-      )) : (
-        <section className="section"><div className="wrap narrow">
-          <p className="lead">Photographs from the mandir are on our Facebook page.</p>
-          <div className="actions"><a className="btn" href={mandir.facebook}>See photos on Facebook</a></div>
-        </div></section>
-      )}
+      <MandirNav here="/gallery" />
+      <PageHead title="Photos" lead="Darshan, festivals and seva. Tap any photo to see it full size." sections={albums.map((a) => [a.id, a.title.split(",")[0]])} />
+      <PageTabs tabs={albums.map((a): [string, string] => [a.id, a.title.split(",")[0]])}>
+      {albums.map((a) => <section className="section album" key={a.id} id={a.id}><div className="wrap"><h2>{a.title}</h2><Viewer className="photos" shots={a.shots} /></div></section>)}
+      </PageTabs>
+      <section className="section rule-top"><div className="wrap"><p className="lead">Newer photos and videos are on <a href={mandir.facebook}>our Facebook page</a>.</p></div></section>
     </>
   );
 }

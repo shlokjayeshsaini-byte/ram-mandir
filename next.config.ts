@@ -35,7 +35,8 @@ const nextConfig: NextConfig = {
     return [
       { source: "/about-temple", destination: "/about", permanent: true },
       { source: "/donation", destination: "/donate", permanent: true },
-      { source: "/live", destination: "/programmes#live", permanent: true },
+      { source: "/live", destination: "/community-events", permanent: true },
+      { source: "/programmes", destination: "/community-events", permanent: true },
     ];
   },
 };

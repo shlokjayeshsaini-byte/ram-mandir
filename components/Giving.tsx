@@ -16,11 +16,8 @@ export function Bank() {
   return (
     <div className="bank">
       <h3>Bank transfer</h3>
-      <dl>
-        {giving.bank.map((b) => (
-          <div key={b.label}><dt>{b.label}</dt><dd><CopyValue value={b.value} label={b.label.toLowerCase()} /></dd></div>
-        ))}
-      </dl>
+      <dl>{giving.bank.map((b) => <div key={b.label}><dt>{b.label}</dt><dd>{b.value}</dd></div>)}</dl>
+      <CopyValue hide value={giving.bank.map((b) => `${b.label}: ${b.value}`).join("\n")} label="all bank details" />
     </div>
   );
 }

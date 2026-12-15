@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 
-export function CopyValue({ value, label }: { value: string; label: string }) {
+export function CopyValue({ value, label, hide }: { value: string; label: string; hide?: boolean }) {
   const [state, setState] = useState<"idle" | "copied" | "failed">("idle");
   async function copy() {
     try {
@@ -14,9 +14,9 @@ export function CopyValue({ value, label }: { value: string; label: string }) {
   }
   return (
     <span className="copy">
-      <span className="copy-value">{value}</span>
+      {hide ? null : <span className="copy-value">{value}</span>}
       <button type="button" onClick={copy} aria-label={`Copy ${label}`}>
-        <span aria-live="polite">{state === "copied" ? "Copied" : state === "failed" ? "Select and copy" : "Copy"}</span>
+        <span aria-live="polite">{state === "copied" ? "Copied" : state === "failed" ? "Select and copy" : hide ? `Copy ${label}` : "Copy"}</span>
       </button>
     </span>
   );
