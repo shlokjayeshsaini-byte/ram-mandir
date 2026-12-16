@@ -7,7 +7,7 @@ import { GetAppButton } from "@/components/GetApp";
 export const metadata: Metadata = { title: "Get the app", description: "Put Shree Ram Mandir, Nairobi on your phone: calendar, darshan, photos and giving.", alternates: { canonical: "/app" } };
 
 export default async function AppPage() {
-  const qr = await QRCode.toString(`${SITE_URL}/app`, { type: "svg", margin: 0, color: { dark: "#6e1e32", light: "#ffffff" } });
+  const qr = await QRCode.toString(`${SITE_URL}/app`, { type: "svg", margin: 0, color: { dark: "#7a2a00", light: "#ffffff" } });
   const stores = nativeApp.appStoreUrl || nativeApp.playStoreUrl;
   return (
     <section className="section app-page"><div className="wrap">

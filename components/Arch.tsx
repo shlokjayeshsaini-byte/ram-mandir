@@ -22,7 +22,7 @@ export function Arch({ wide, children }: { wide?: boolean; children: ReactNode }
 export function ArchRow() {
   return (
     <svg className="arch-row" aria-hidden="true" focusable="false" height="56">
-      <defs><pattern id="arch-row" width="120" height="56" patternUnits="userSpaceOnUse" x="0"><path d="M0 56V34H10V24H22V15H34V8Q52 8 60 0Q68 8 86 8V15H98V24H110V34H120V56Z" fill="#6e1e32" /></pattern></defs>
+      <defs><pattern id="arch-row" width="120" height="56" patternUnits="userSpaceOnUse" x="0"><path d="M0 56V34H10V24H22V15H34V8Q52 8 60 0Q68 8 86 8V15H98V24H110V34H120V56Z" fill="#ff9933" /></pattern></defs>
       <rect width="100%" height="57" fill="url(#arch-row)" />
     </svg>
   );
