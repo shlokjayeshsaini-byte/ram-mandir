@@ -53,4 +53,4 @@ Fonts: Tiro Devanagari Hindi and Mukta, SIL Open Font License.
 
 ## Deploy
 
-Pushing to `main` deploys to production on Vercel (team suka2, project ram-mandir): https://ram-mandir-swart.vercel.app
+Pushing to `main` deploys to production on Vercel (team suka2, project ram-mandir): https://www.srmnairobi.com. The domain, DNS and email are on Safaricom Business (cPanel); A @ 216.150.1.1 and CNAME www point to Vercel
