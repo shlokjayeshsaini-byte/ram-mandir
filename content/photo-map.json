@@ -1,4 +1,48 @@
 {
+ "/media/centre-plan-basement.webp": {
+  "id": "centre-plan-basement-d62f233c",
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoMABAAA4BaJaQAAujbX+O1NwAA/vYVJ7EoOFdQvbBsgzdogqsw51Gh3wByPGDZE9A7zwgL7OwsyOngAAA="
+ },
+ "/media/centre-plan-fifth.webp": {
+  "id": "centre-plan-fifth-0d62a34b",
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoMABAAA4BaJZwAAp2YUD13QAD++LpY4xa4DK2J0RrURs4Z0s5xqf/N8NuNJboUq5a9vfWmxl7M9RuTArlkZECbo8DgAA=="
+ },
+ "/media/centre-plan-first.webp": {
+  "id": "centre-plan-first-ca143e56",
+  "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoMABAAA4BaJaQAAp0+Yq4EAAD++LpmcdQ4bUUEV7CsHvvzc9yQ24aXn1Sz8AAA"
+ },
+ "/media/centre-plan-fourth.webp": {
+  "id": "centre-plan-fourth-a8b33162",
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADQAQCdASoMABAAA4BaJaQAAlxTChpVwAD++Lpma7GdzgKyJMvHVYS+Ug4haY0CO2cAGZIAAAA="
+ },
+ "/media/centre-plan-lower-ground.webp": {
+  "id": "centre-plan-lower-ground-7fcd3a4f",
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACwAQCdASoMABAAA4BaJaQAAueE6v4AAP7wrDHgGOD9FJZP5RGG8EDtJjPvvsXEuT9/9IAAAAA="
+ },
+ "/media/centre-plan-roof.webp": {
+  "id": "centre-plan-roof-889298d9",
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoNABAAA4BaJZwAAuQvbrdLgXQA/vi5hZmrvO7/zvodGg53ivsRsjNKT2HZGpVpqggwevGNQAA="
+ },
+ "/media/centre-plan-second.webp": {
+  "id": "centre-plan-second-494fc28b",
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoMABAAA4BaJaQAAqH30gHhsAAA/vi6ZoekkGLTSDRF4keLjAyZeQEot2o7kbUQRZRHSo0wAAA="
+ },
+ "/media/centre-plan-sixth-to-tenth.webp": {
+  "id": "centre-plan-sixth-to-tenth-5becae9b",
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoMABAAA4BaJZwAAqH4CquGOiAA/vi6Wu6xFIeQAiZKvlKi9R4KID+KgLuW7iXXeEqxx3d+3lAI6RoyAYnSnQkVv8u953R4HAA="
+ },
+ "/media/centre-plan-third.webp": {
+  "id": "centre-plan-third-724b21c8",
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoNABAAA4BaJZQAAvc/+IQkrAAA/vi6J7Wt2PutaigRKBsOE/ZX/C/5+d4hq5V54Yo57JfUBeskzV1R1AdqJsNHUIjA43gwPxgAAA=="
+ },
+ "/media/centre-plan-upper-ground.webp": {
+  "id": "centre-plan-upper-ground-c8eb7808",
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoMABAAA4BaJZwAAud+ih7aRAAA/vCyPPnUn6VIj3iyXdWsk9ZbnZ6IdwuZDaA7DxWxqIVgFAA="
+ },
+ "/media/centre-section.webp": {
+  "id": "centre-section-3e51179b",
+  "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoQAA8AA4BaJaQAAuddTqQeI2AA/vfu0rLsd4OwmbEiWvD7/HgYh3CmAAA="
+ },
  "/media/chalisa-aarti.webp": {
   "id": "chalisa-aarti-ab62a6ae",
   "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAcAA4BaJQBOgBkqeoyLEgD2iMeFy5RUHmKu2Q2aNMCFGNB1bSaP9iSAT2k1LtP9691/wQlFM4y9fAvs2254YieCR1RcAAA="
@@ -14,6 +58,10 @@
  "/media/charity-2.webp": {
   "id": "charity-2-a0a2367e",
   "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAQCdASoQAA0AA4BaJZQCw7DameWqQADh+vRS1UFcqNWPT3TBFEh19+DnmlobjwH8p089RWnvnPr/QIVP5t5U4V+ZjDo2ChCoFpIhK4Rp8mKN9xLSXswt+B7eaD1kU4wqyWAA"
+ },
+ "/media/community-centre.webp": {
+  "id": "community-centre-218b23dd",
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAA4AA4BaJZQCdADi9ZRBYAAA/uosQvJKUeuAM/1YPBc1VsvWWWrHQPgHFaUGzw/o53MstyDj42PyMdX/CeQ7zSVm4C6LLufqeSV5Q0T34mUhuwAAAA=="
  },
  "/media/curtain.webp": {
   "id": "curtain-1443af59",

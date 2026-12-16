@@ -6,7 +6,7 @@ import { community } from "@/content/events";
 import { aartiLine, mandir } from "@/content/site";
 import { hall, janmashtami, kitchen, krishna, pot, shrines, sunderkand, temple } from "@/content/photos";
 import { builtOn } from "@/lib/today";
-import { Building } from "@/components/Building";
+import { Centre } from "@/components/Centre";
 import { Darshan } from "@/components/Darshan";
 import { GetAppCard } from "@/components/GetApp";
 import { Festivals } from "@/components/Festivals";
@@ -102,15 +102,15 @@ export default function Home() {
         <div className="wrap home-grid">
           <div>
             <h2>A home for our elders</h2>
-            <p className="lead">With the blessings of Shree Ram, the mandir plans to build a retirement home beside the temple, where our elders may live with dignity, comfort and care. The mandir knows of no other facility like it in East and Central Africa.</p>
+            <p className="lead">With the blessings of Shree Ram, the mandir plans to build a community centre beside the temple. At its heart is a home where our elders may live with dignity, comfort and care. The mandir knows of no other facility like it in East and Central Africa.</p>
             <dl className="big-facts">
-              <div><dt>beds offered completely free of cost to elders in need</dt><dd>42</dd></div>
-              <div><dt>further beds, in one-bed and two-bed rooms</dt><dd>142</dd></div>
+              <div><dt>residential beds, from shared rooms to private apartments</dt><dd>142</dd></div>
+              <div><dt>beds to be offered completely free of cost to elders in need</dt><dd>42</dd></div>
             </dl>
-            <p>The home will include a hospital, a temple for prayers, a library and a cinema theatre. The estimated cost is KES 1 billion.</p>
+            <p>The centre will also have a medical centre, an extension to the temple, and halls for weddings and community functions. The estimated cost is KES 1 billion.</p>
             <div className="actions"><Link className="btn btn-gold" href="/retirement-home">View the plans</Link><Link className="btn btn-ghost" href="/retirement-home#support">Support this seva</Link></div>
           </div>
-          <Building />
+          <Centre />
         </div>
       </section>
 

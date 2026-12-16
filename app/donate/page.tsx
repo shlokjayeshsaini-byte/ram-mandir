@@ -16,7 +16,7 @@ export default function Donate() {
         <div id="abroad"><h2>From abroad</h2><Bank /></div>
       </div>
       <div className="wrap"><p className="gap-t">Before confirming, please check that the name shown is Shree Ram Mandir. To request a receipt, or to dedicate your donation to a particular seva, please call {mandir.phoneLocal} or email <a href={`mailto:${mandir.email}`}>{mandir.email}</a>.</p><p>With gratitude to all who support the mandir. <Link href="/donors">View our donors</Link></p></div></section>
-      <section className="home-band"><div className="wrap band-split"><h2>A home for our elders</h2><div><p className="lead">A home beside the mandir with 42 beds free of cost for elders in need, 142 further beds and a hospital. The estimated cost is KES 1 billion.</p><div className="actions"><Link className="btn btn-gold" href="/retirement-home">View the plans</Link></div></div></div></section>
+      <section className="home-band"><div className="wrap band-split"><h2>A home for our elders</h2><div><p className="lead">A community centre beside the mandir, with a home of 142 beds for our elders, 42 beds to be offered free of cost to those in need, and a medical centre. The estimated cost is KES 1 billion.</p><div className="actions"><Link className="btn btn-gold" href="/retirement-home">View the plans</Link></div></div></div></section>
     </>
   );
 }

@@ -1,7 +1,12 @@
-/** The retirement home project. Source: the mandir's New Year announcement and the Ram Katha invitation. */
+/**
+ * The community centre and senior home. Building facts: the architects' brochure,
+ * concept layouts of November 2026. The 42 free beds, the cost and the meeting:
+ * the mandir's New Year announcement. The brochure does not mention free beds.
+ */
 export const project = {
+  name: "Shree Ram Mandir Community Centre",
   title: "A retirement home for our elders",
-  lead: "Shree Ram Mandir plans to build a home where elders of our community can live a dignified and comfortable retired life, beside the mandir in Parklands.",
+  lead: "With the blessings of Shree Ram, the mandir plans to build a community centre beside the temple. At its heart is a home where our elders may live with dignity, comfort and care.",
   cost: "KES 1 billion",
   why: [
     "In many of our homes, children go abroad to study in the UK, the USA, Canada, Australia and other countries, and most settle there. They wish to see their ageing parents well cared for, while many parents prefer to remain in Kenya.",
@@ -9,23 +14,36 @@ export const project = {
   ],
   first: "The mandir knows of no other facility like it in East and Central Africa.",
   facts: [
-    { value: "42", label: "beds offered completely free of cost to elders in need" },
-    { value: "142", label: "further beds, in one-bed and two-bed rooms" },
+    { value: "142", label: "residential beds, from shared rooms to private apartments" },
+    { value: "42", label: "beds to be offered completely free of cost to elders in need" },
     { value: "KES 1 billion", label: "estimated project cost" },
   ],
-  // The announcement says 11 floors above ground but describes ten. Give the number once confirmed.
-  size: "Three basement levels and two ground floors, with the hospital, the hall and the homes above.",
+  size: "Three basements and two ground floors, with eleven floors above, the last of them a roof garden.",
+  figures: [
+    { value: "24,000 sq m", label: "built-up area" },
+    { value: "1,000 sq m", label: "temple extension" },
+    { value: "175", label: "parking bays" },
+    { value: "6", label: "lifts" },
+  ],
   /** Top of the building first. `kind` sets the colour. */
   floors: [
-    { level: "Third to tenth floors", kind: "homes", title: "142 beds", text: "One-bed and two-bed rooms for residents." },
-    { level: "Second floor", kind: "free", title: "42 beds free of cost, and a multi-purpose hall", text: "Beds offered completely free of cost to elders in need, and a hall for community functions." },
-    { level: "First floor", kind: "care", title: "Fully equipped hospital", text: "Consultation, X-ray, CT scan, nursing care and supporting services." },
-    { level: "Upper ground floor", kind: "ground", title: "Reception, lifts and flats for the temple priests", text: "Level with the present temple and connected to its main hall." },
-    { level: "Lower ground floor", kind: "ground", title: "Shops and cafeteria", text: "Convenience stores, a pharmacy, a cafeteria, and a shop for religious books and materials." },
-    { level: "Three basements", kind: "parking", title: "Parking", text: "Three levels underground." },
+    { level: "Eleventh floor", kind: "garden", title: "Roof garden", text: "A sky garden with 16 day beds, a walking track, terraced gardens and a rooftop lounge." },
+    { level: "Sixth to tenth floors", kind: "homes", title: "Independent and assisted living, 75 beds", text: "Each floor has 11 studios and 2 two-bedroom apartments, with a residents' lounge, a terrace and assisted bathrooms." },
+    { level: "Fifth floor", kind: "homes", title: "Memory and dementia care, 20 beds", text: "Twenty private ensuite rooms, with nurse stations, assisted bathrooms and lounges." },
+    { level: "Fourth floor", kind: "homes", title: "Shared living, 47 beds", text: "Seven dormitories of four to six beds and seven double rooms, with nurse stations and lounges for residents and visitors." },
+    { level: "Third floor", kind: "homes", title: "The social heart of the home", text: "A cafeteria for 100, a 40-seat cinema, a library, a games lounge and an indoor garden." },
+    { level: "Second floor", kind: "care", title: "Medical centre", text: "Consultation and procedure rooms, emergency ward, laboratory, pharmacy, CT scan and X-ray, with 13 in-patient beds." },
+    { level: "First floor", kind: "ground", title: "Wedding and multipurpose halls", text: "Two halls of 406 and 450 sq m, used together or separately, with a kitchen, bride and groom rooms and terraces." },
+    { level: "Upper ground floor", kind: "ground", title: "Temple extension and priests' homes", text: "A temple hall of 1,000 sq m, linked by a walkway to the present temple, and three homes for the priests." },
+    { level: "Lower ground floor", kind: "ground", title: "Entrances, shops and coffee shop", text: "Lobbies for the home and the medical centre, a vegetarian supermarket, a coffee shop and other shops." },
+    { level: "Three basements", kind: "parking", title: "Parking for 175 cars", text: "With lifts for visitors and patients, and a bed lift." },
   ],
-  amenities: ["Medical services", "Temple for prayers", "Cinema theatre", "Library", "Game room", "Walking ground", "Cafeterias"],
-  access: "The building will have two access roads, one from Bhanderi Road and one from Masari Road.",
+  amenities: ["Temple for prayers", "Medical centre", "Nurse stations", "Cafeteria", "Cinema", "Library", "Games lounge", "Garden atrium", "Sky garden", "Walking track"],
+  access: "The building stands beside the present mandir, between Bhanderi Road and Masari Road. It will have its own borehole water and two standby generators.",
+  architects: "Constru Consultants Ltd., Architects and Urban Designers",
+  developer: "Trustees of Shree Ram Mandir Marwadi Rajputara Community",
+  planNote: "Concept layouts of November 2026, subject to client and statutory approvals. Areas and counts are indicative.",
+  brochure: "/documents/shree-ram-mandir-community-centre.pdf",
   decision: "The project was approved unanimously at the special general meeting held at the mandir on 10 November. The meeting appointed Shri Gopakumar, trustee of the Sri Ayyappa temple, as chairman of the project.",
   roles: ["CEO and project manager", "Finance assistant", "Brand ambassador"],
   bhumiPoojan: "The mandir will announce the dates of the Bhumi Poojan. All devotees are requested to participate.",

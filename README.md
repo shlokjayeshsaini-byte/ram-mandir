@@ -16,7 +16,7 @@ pnpm build           # production build
 | --- | --- |
 | Address, phone, darshan hours, donation details | `content/site.ts` |
 | Ram Katha | `content/katha.ts` |
-| Senior home project | `content/retirement-home.ts` |
+| Community centre and senior home | `content/retirement-home.ts`, floor plans in `content/photos.ts` |
 | Community events and the calendar | `content/events.ts` |
 | Weekly satsangs, festivals, history, deities | `content/mandir.ts` |
 | Trustees | `content/people.ts` |
@@ -42,7 +42,7 @@ Set `RESEND_API_KEY` and `RESEND_FROM` (see `.env.example`). Without them the fo
 3. The names on the Durga Maa, Mataji and Lakshmi Narayan photographs.
 4. The first-visit guidance on `/visit`, which is general mandir etiquette.
 5. Festival dates, which follow the New Delhi panchang.
-6. Senior home: the announcement says 11 floors above ground but describes ten (the site gives no total), and gives no year for the 10 November meeting.
+6. Community centre: whether the 42 free beds are part of the 142, the current cost estimate, and the year of the 10 November meeting.
 7. Consent before using the food seva photographs that show children. They are not on the site.
 
 ## Sources

@@ -126,5 +126,53 @@
  "curtain.webp": [
   520,
   1100
+ ],
+ "community-centre.webp": [
+  1724,
+  1536
+ ],
+ "centre-section.webp": [
+  1500,
+  1380
+ ],
+ "centre-plan-lower-ground.webp": [
+  1500,
+  1980
+ ],
+ "centre-plan-upper-ground.webp": [
+  1500,
+  1972
+ ],
+ "centre-plan-first.webp": [
+  1500,
+  2007
+ ],
+ "centre-plan-second.webp": [
+  1500,
+  1957
+ ],
+ "centre-plan-third.webp": [
+  1500,
+  1817
+ ],
+ "centre-plan-fourth.webp": [
+  1500,
+  2009
+ ],
+ "centre-plan-fifth.webp": [
+  1500,
+  1944
+ ],
+ "centre-plan-sixth-to-tenth.webp": [
+  1500,
+  2017
+ ],
+ "centre-plan-roof.webp": [
+  1500,
+  1831
+ ],
+ "centre-plan-basement.webp": [
+  1500,
+  1990
  ]
 }

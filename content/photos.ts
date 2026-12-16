@@ -33,6 +33,16 @@ export const pot = shot("pot.webp", "A large steel pot steaming over a wood fire
 export const serving = shot("seva-serving.webp", "A volunteer serving a hot meal from a large pot");
 export const carrots = shot("kitchen-4.webp", "Volunteers peeling potatoes and cutting carrots");
 
+/** The proposed community centre. Source: the architects' brochure, November 2026. */
+export const centre = shot("community-centre.webp", "Architects' impression of the Shree Ram Mandir Community Centre at dusk: a tall building with planted terraces, beside the mandir");
+const plan = (file: string, name: string) => shot(`centre-${file}.webp`, `Architects' drawing: ${name.toLowerCase()}`, name);
+export const plans = [
+  plan("plan-roof", "Eleventh floor, roof garden"), plan("plan-sixth-to-tenth", "Sixth to tenth floors, apartments"), plan("plan-fifth", "Fifth floor, memory care"),
+  plan("plan-fourth", "Fourth floor, shared living"), plan("plan-third", "Third floor, social floor"), plan("plan-second", "Second floor, medical centre"),
+  plan("plan-first", "First floor, halls"), plan("plan-upper-ground", "Upper ground floor, temple extension"), plan("plan-lower-ground", "Lower ground floor, entrances and shops"),
+  plan("plan-basement", "Basements 1 and 2, parking"), plan("section", "The whole building from the side"),
+];
+
 export const albums: { title: string; id: string; shots: Shot[] }[] = [
   { title: "Darshan", id: "darshan", shots: [...shrineList, krishna, shot("devi.webp", "The murti of Devi Maa adorned in deep red with garlands", "Devi Maa", "देवी माँ"), shot("hanumanji-garland.webp", "The murti of Shree Hanumanji with a garland of roses", "Shree Hanumanji", "श्री हनुमानजी"), hall] },
   { title: "Janmashtami at midnight", id: "janmashtami", shots: [janmashtami, ...["2", "3", "1", "5"].map((n) => shot(`janmashtami-${n}.webp`, "Devotees celebrating Janmashtami in the main hall"))] },

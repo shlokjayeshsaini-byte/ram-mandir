@@ -3,7 +3,7 @@ import { donorTiers } from "@/content/donors";
 import { katha, kathaIsOn, retirementHome } from "@/content/katha";
 import { deities, festivals, history, weekly } from "@/content/mandir";
 import { trustees } from "@/content/people";
-import { albums, shrineList } from "@/content/photos";
+import { albums, centre, plans, shrineList } from "@/content/photos";
 import { project } from "@/content/retirement-home";
 import { giving, mandir, SITE_URL } from "@/content/site";
 
@@ -29,7 +29,7 @@ export function GET() {
       community: community.map((c) => ({ ...c, poster: link(c.poster) })),
       weekly,
       festivals,
-      seniorHome: { ...project, ...{ summary: retirementHome }, url: link("/retirement-home") },
+      seniorHome: { ...project, brochure: link(project.brochure), picture: link(centre.src), plans: plans.map(photo), ...{ summary: retirementHome }, url: link("/retirement-home") },
       darshan: shrineList.map(photo),
       albums: albums.map((a) => ({ ...a, shots: a.shots.map(photo) })),
       deities,

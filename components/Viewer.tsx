@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import type { Shot } from "@/content/photos";
 
 /** Photos that open full screen. `frame` draws each thumbnail. */
-export function Viewer({ shots, className, arches, sizes = "(max-width: 700px) 60vw, 420px", children }: { shots: Shot[]; className: string; arches?: boolean; sizes?: string; children?: ReactNode }) {
+export function Viewer({ shots, className, arches, captions, sizes = "(max-width: 700px) 60vw, 420px", children }: { shots: Shot[]; className: string; arches?: boolean; captions?: boolean; sizes?: string; children?: ReactNode }) {
   const [at, setAt] = useState<number | null>(null);
   const box = useRef<HTMLDialogElement>(null);
   const touch = useRef(0);
@@ -25,6 +25,7 @@ export function Viewer({ shots, className, arches, sizes = "(max-width: 700px) 6
               {arches ? (
                 <span className="arch"><span><Photo src={p.src} alt="" width={p.width} height={p.height} sizes={sizes} /></span></span>
               ) : <Photo className="pic" src={p.src} alt="" width={p.width} height={p.height} sizes={sizes} />}
+              {captions && p.name ? <span className="shot-caption">{p.name}</span> : null}
               {arches && p.name ? <span className="shot-name"><b>{p.name}</b><span lang="hi">{p.hindi}</span></span> : null}
             </button>
           </li>
