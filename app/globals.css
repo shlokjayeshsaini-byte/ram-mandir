@@ -539,8 +539,9 @@ summary { padding: 20px 0; font-weight: 600; font-size: 1.25rem; cursor: pointer
   .milestone { font-size: 1.1875rem; }
   .band-split { gap: 12px; }
   .darshan-head h1 { margin-bottom: .75rem; }
-  .cal-filter { display: grid; grid-template-columns: auto 1fr; gap: 0 20px; }
-  .cal-filter label { gap: 8px; white-space: nowrap; }
+  .cal-filter { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 158px), auto)); justify-content: start; gap: 0 10px; min-width: 0; }
+  .cal-filter label { gap: 7px; font-size: 1.0625rem; }
+  .cal-filter label input { margin-left: 0; }
   .cal-filter input { flex: none; }
   [data-tabs] > section#buildings { padding-bottom: 48px; }
   .split:has(> details) { gap: 0; }
