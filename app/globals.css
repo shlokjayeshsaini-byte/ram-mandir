@@ -299,6 +299,8 @@ main:focus { outline: none; }
 .tribute + .tier { border-top: 1px solid var(--line); }
 .tier-platinum { --shade: var(--darkest); --name: 2.25rem; } .tier-gold { --shade: var(--kesar); --name: 2rem; } .tier-silver { --shade: var(--bhagwa); --name: 1.75rem; } .tier-bronze { --shade: var(--amber); --name: 1.5rem; } .tier-seva { --shade: var(--haldi); --name: 1.375rem; }
 .tier ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px 40px; }
+.gift + .gift { margin-top: 26px; }
+.gift h3 { font: 400 1rem/1.4 var(--body); color: var(--muted); margin: 0 0 12px; }
 .tier li b { display: block; font: 400 var(--name)/1.25 var(--display); color: var(--deep); overflow-wrap: anywhere; }
 .tier li span { display: block; font-size: 1.0625rem; line-height: 1.45; }
 .timeline li { display: grid; grid-template-columns: 300px 1fr; gap: 8px 40px; padding-block: 28px; border-top: 1px solid var(--line); }
@@ -456,7 +458,10 @@ summary { padding: 20px 0; font-weight: 600; font-size: 1.25rem; cursor: pointer
   .bank dl div, .form { grid-template-columns: 1fr; }
   .names { columns: 1; }
   .tier { grid-template-columns: minmax(0, 1fr); padding: 22px 0 20px 18px; --name: 1.5rem; }
-  .tier ul { gap: 12px; }
+  .tier ul { gap: 10px; }
+  .tier li b { font-size: min(var(--name), 1.375rem); }
+  .gift + .gift { margin-top: 18px; }
+  .gift h3 { margin-bottom: 8px; }
   .footer nav { grid-template-columns: 1fr 1fr; }
   .calendar th { text-align: center; padding: 4px 0; }
   .calendar td { height: 62px; }

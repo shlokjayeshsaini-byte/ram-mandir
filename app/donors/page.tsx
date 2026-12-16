@@ -20,7 +20,12 @@ export default function Donors() {
         {donorTiers.map((t) => (
           <section key={t.id} id={t.id} className={`tier tier-${t.id}`} aria-labelledby={`${t.id}-title`}>
             <div><h2 id={`${t.id}-title`}>{t.title}</h2>{t.about ? <p>{t.about}</p> : null}</div>
-            {t.donors.length ? <ul>{t.donors.map((d) => <li key={d.name}><b>{d.name}</b>{d.note ? <span>{d.note}</span> : null}</li>)}</ul> : <p className="tier-soon">Names to be announced</p>}
+            {t.donors.length ? <div>{[...new Set(t.donors.map((d) => d.gift))].map((gift) => (
+              <div className="gift" key={gift ?? "all"}>
+                {gift ? <h3>({gift})</h3> : null}
+                <ul>{t.donors.filter((d) => d.gift === gift).map((d) => <li key={d.name}><b>{d.name}</b>{d.note ? <span>{d.note}</span> : null}</li>)}</ul>
+              </div>
+            ))}</div> : <p className="tier-soon">Names to be announced</p>}
           </section>
         ))}
         <p className="lead gap-t">To offer a donation, or to ask about being listed here, please call the mandir office on <a href={`tel:${mandir.phone.replace(/\s/g, "")}`}>{mandir.phoneLocal}</a>.</p>
