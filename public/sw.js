@@ -1,6 +1,6 @@
 /* Keeps the last visited pages and photos on the phone for weak signal. */
 const PAGES = "pages-v1";
-const FILES = "files-v1";
+const FILES = "files-v2";
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(PAGES).then((c) => c.addAll(["/offline"])).then(() => self.skipWaiting()));
 });
@@ -29,7 +29,7 @@ self.addEventListener("fetch", (e) => {
     })());
     return;
   }
-  if (/^\/(_next\/static|_next\/image|media|brand|icons|events|katha\/.*\.jpg)/.test(url.pathname)) {
+  if (/^\/(_next\/static|img|media|brand|icons|events|katha\/.*\.jpg)/.test(url.pathname)) {
     e.respondWith((async () => {
       const c = await caches.open(FILES);
       const hit = await c.match(req);

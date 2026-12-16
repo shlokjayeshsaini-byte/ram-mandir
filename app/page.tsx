@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { Photo } from "@/components/Photo";
 import Link from "next/link";
 import { katha, kathaIsOn } from "@/content/katha";
 import { community } from "@/content/events";
@@ -40,7 +40,7 @@ export default function Home() {
         </div>
         <div className="hero-scene">
           <span className="sun" />
-          <Image src={temple.src} alt={temple.alt} width={temple.width} height={temple.height} sizes="(max-width: 760px) 210vw, 100vw" preload />
+          <Photo src={temple.src} alt={temple.alt} width={temple.width} height={temple.height} sizes="(max-width: 760px) 210vw, 100vw" preload />
         </div>
       </section>
 
@@ -50,7 +50,7 @@ export default function Home() {
 
       <nav className="tiles" aria-label="Explore the mandir"><div className="wrap">
         {([["/darshan", "Darshan", shrines.durga.src], ["/community-events", "Calendar", janmashtami.src], ["/retirement-home", "Senior home", sunderkand.src], ["/gallery", "Photos", krishna.src], ["/seva", "Seva", kitchen.src], ["/about", "History", hall.src]] as const).map(([href, label, src]) => (
-          <Link key={href} href={href}><Image src={src} alt="" width={300} height={220} sizes="46vw" /><span>{label}</span></Link>
+          <Link key={href} href={href}><Photo src={src} alt="" width={300} height={220} sizes="46vw" /><span>{label}</span></Link>
         ))}
       </div></nav>
 
@@ -86,7 +86,7 @@ export default function Home() {
               {community.map((c) => (
                 <li key={c.slug}>
                   <Link href={`/community-events#${c.slug}`}>
-                    <Image src={c.poster} alt="" width={c.width} height={c.height} sizes="200px" />
+                    <Photo src={c.poster} alt="" width={c.width} height={c.height} sizes="200px" />
                     <span><b>{c.name}</b>{c.when}<br />{c.time}</span>
                   </Link>
                 </li>

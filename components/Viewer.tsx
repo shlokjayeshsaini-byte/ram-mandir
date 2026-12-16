@@ -1,10 +1,10 @@
 "use client";
-import Image from "next/image";
+import { Photo } from "@/components/Photo";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import type { Shot } from "@/content/photos";
 
 /** Photos that open full screen. `frame` draws each thumbnail. */
-export function Viewer({ shots, className, arches, sizes = "(max-width: 700px) 92vw, 420px", children }: { shots: Shot[]; className: string; arches?: boolean; sizes?: string; children?: ReactNode }) {
+export function Viewer({ shots, className, arches, sizes = "(max-width: 700px) 60vw, 420px", children }: { shots: Shot[]; className: string; arches?: boolean; sizes?: string; children?: ReactNode }) {
   const [at, setAt] = useState<number | null>(null);
   const box = useRef<HTMLDialogElement>(null);
   const touch = useRef(0);
@@ -14,6 +14,8 @@ export function Viewer({ shots, className, arches, sizes = "(max-width: 700px) 9
   }, [open]);
   const step = (n: number) => setAt((v) => (v === null ? v : (v + n + shots.length) % shots.length));
   const s = open ? shots[at] : null;
+  // The photos on either side load while this one is being looked at.
+  const beside = open && shots.length > 1 ? [shots[(at + 1) % shots.length], shots[(at - 1 + shots.length) % shots.length]] : [];
   return (
     <>
       <ul className={className}>
@@ -21,8 +23,8 @@ export function Viewer({ shots, className, arches, sizes = "(max-width: 700px) 9
           <li key={p.src}>
             <button type="button" className="shot" onClick={() => setAt(i)} aria-label={`Open photo: ${p.name ?? p.alt}`}>
               {arches ? (
-                <span className="arch"><span><Image src={p.src} alt="" width={p.width} height={p.height} sizes={sizes} /></span></span>
-              ) : <Image className="pic" src={p.src} alt="" width={p.width} height={p.height} sizes={sizes} />}
+                <span className="arch"><span><Photo src={p.src} alt="" width={p.width} height={p.height} sizes={sizes} /></span></span>
+              ) : <Photo className="pic" src={p.src} alt="" width={p.width} height={p.height} sizes={sizes} />}
               {arches && p.name ? <span className="shot-name"><b>{p.name}</b><span lang="hi">{p.hindi}</span></span> : null}
             </button>
           </li>
@@ -40,7 +42,8 @@ export function Viewer({ shots, className, arches, sizes = "(max-width: 700px) 9
       >
         {s ? (
           <>
-            <div className="viewer-stage"><Image key={s.src} src={s.src} alt={s.alt} width={s.width} height={s.height} sizes="100vw" /></div>
+            <div className="viewer-stage"><Photo key={s.src} src={s.src} alt={s.alt} width={s.width} height={s.height} sizes="100vw" loading="eager" /></div>
+            <div className="ahead" aria-hidden="true">{beside.map((b) => <Photo key={b.src} src={b.src} alt="" width={b.width} height={b.height} sizes="100vw" loading="eager" />)}</div>
             <div className="viewer-bar">
               <p aria-live="polite">{s.name ? <><b>{s.name}</b> <span lang="hi">{s.hindi}</span></> : s.alt}</p>
               <div>

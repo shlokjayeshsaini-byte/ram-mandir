@@ -44,3 +44,6 @@ next-env.d.ts
 # keep the documented example
 !.env.example
 
+
+# made by scripts/photos.mjs
+/public/img/

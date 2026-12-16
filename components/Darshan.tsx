@@ -1,5 +1,5 @@
 "use client";
-import Image from "next/image";
+import { Photo } from "@/components/Photo";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { shrines } from "@/content/photos";
@@ -50,7 +50,7 @@ export function Darshan() {
           </div>
           <figure className="sanctum">
             <span className="arch arch-wide"><span>
-              <Image src={s.src} alt={s.alt} width={s.width} height={s.height} sizes="(max-width: 900px) 94vw, 780px" />
+              <Photo src={s.src} alt={s.alt} width={s.width} height={s.height} sizes="(max-width: 900px) 94vw, 780px" />
               <span className="curtain curtain-l" /><span className="curtain curtain-r" /><span className="pelmet" />
             </span></span>
             <figcaption><b>{s.name}</b> <span lang="hi">{s.hindi}</span></figcaption>

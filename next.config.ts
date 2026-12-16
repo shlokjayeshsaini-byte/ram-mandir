@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
+import photoWidths from "./lib/photo-widths.json";
 
+const { widths } = photoWidths;
 const dev = process.env.NODE_ENV === "development";
 const csp = [
   "default-src 'self'",
@@ -17,7 +19,7 @@ const csp = [
 const nextConfig: NextConfig = {
   turbopack: { root: __dirname },
   poweredByHeader: false,
-  images: { formats: ["image/avif", "image/webp"], qualities: [75, 90] },
+  images: { loader: "custom", loaderFile: "./lib/photo-loader.ts", imageSizes: widths.filter((w) => w < 640), deviceSizes: widths.filter((w) => w >= 640) },
   async headers() {
     return [{
       source: "/:path*",
@@ -28,7 +30,11 @@ const nextConfig: NextConfig = {
         { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
         { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
       ],
-    }];
+    },
+    // The file name changes when the photo does, so phones never need to ask again.
+    { source: "/img/:file*", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
+    { source: "/:folder(media|events|brand|icons)/:file*", headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }] },
+    ];
   },
   // Addresses on the old WordPress site.
   async redirects() {

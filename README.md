@@ -20,7 +20,7 @@ pnpm build           # production build
 | Community events and the calendar | `content/events.ts` |
 | Weekly satsangs, festivals, history, deities | `content/mandir.ts` |
 | Trustees | `content/people.ts` |
-| Photographs | `content/photos.ts`, files in `public/media/`, sizes in `content/photo-sizes.json` |
+| Photographs | `content/photos.ts`, files in `public/media/`, sizes in `content/photo-sizes.json`. Every screen size is made during the build by `scripts/photos.mjs` |
 | App Store and Google Play links | `content/app.ts` |
 | Colours and type | top of `app/globals.css` |
 

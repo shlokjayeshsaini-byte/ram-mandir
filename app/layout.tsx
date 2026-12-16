@@ -8,6 +8,7 @@ import { mandir, SITE_URL } from "@/content/site";
 import { kathaIsOn } from "@/content/katha";
 import { AppSetup } from "@/components/GetApp";
 import { nativeApp } from "@/content/app";
+import { PhotosAhead } from "@/components/PhotosAhead";
 import { Header } from "@/components/Header";
 import { ArchDefs } from "@/components/Arch";
 import { Footer } from "@/components/Footer";
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <a className="skip" href="#main">Skip to content</a>
         <AppSetup />
+        <PhotosAhead />
         <ArchDefs />
         <Header katha={kathaIsOn()} />
         <main id="main" tabIndex={-1}>{children}</main>

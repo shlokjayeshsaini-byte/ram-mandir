@@ -49,7 +49,7 @@ export function GetAppCard() {
   return (
     <aside className="get-app" aria-label="Get the app">
       <div className="wrap">
-        <Image src="/icons/icon-192.png" alt="" width={64} height={64} />
+        <Image src="/icons/icon-192.png" alt="" width={64} height={64} unoptimized />
         <p><b>The mandir on your phone</b>Darshan, the calendar and photographs, always with you.</p>
         <GetAppButton />
         <button type="button" className="get-app-no" onClick={() => setShut(true)}>Not now</button>

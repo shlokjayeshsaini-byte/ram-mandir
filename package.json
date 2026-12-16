@@ -3,8 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "photos": "node scripts/photos.mjs",
+    "dev": "node scripts/photos.mjs && next dev",
+    "build": "node scripts/photos.mjs && next build",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit"

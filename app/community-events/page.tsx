@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { Photo } from "@/components/Photo";
 import Link from "next/link";
 import { community } from "@/content/events";
 import { katha, kathaIsOn } from "@/content/katha";
@@ -39,7 +39,7 @@ export default function CommunityEvents() {
         <div className="community">
           {community.map((c) => (
             <article key={c.slug} id={c.slug}>
-              <a href={c.poster} aria-label={`Open the ${c.name} flyer full size`}><Image src={c.poster} alt={`${c.name} flyer: ${c.when.toLowerCase()}, ${c.time}, Shree Ram Mandir`} width={c.width} height={c.height} sizes="(max-width: 700px) 90vw, 300px" quality={90} /></a>
+              <a href={c.poster} aria-label={`Open the ${c.name} flyer full size`}><Photo src={c.poster} alt={`${c.name} flyer: ${c.when.toLowerCase()}, ${c.time}, Shree Ram Mandir`} width={c.width} height={c.height} sizes="(max-width: 700px) 90vw, 300px" /></a>
               <div>
                 <h3>{c.name}</h3>
                 <p className="lead"><b>{c.when}</b><br />{c.time}</p>

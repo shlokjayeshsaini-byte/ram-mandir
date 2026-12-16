@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { Photo } from "@/components/Photo";
 import Link from "next/link";
 import { katha } from "@/content/katha";
 import { SITE_URL } from "@/content/site";
@@ -26,7 +26,7 @@ export function KathaBand({ page = false }: { page?: boolean }) {
           </div>
         </div>
         <a className="poster" href={katha.flyer} aria-label="Open the invitation full size">
-          <Image src={katha.flyer} alt="Invitation to the Shree Ramcharit Manas Katha by Pujya Bhaishri Rameshbhai Oza, presented by the Kenya Hindu Community" width={864} height={1152} sizes="(max-width: 900px) 86vw, 460px" quality={90} />
+          <Photo src={katha.flyer} alt="Invitation to the Shree Ramcharit Manas Katha by Pujya Bhaishri Rameshbhai Oza, presented by the Kenya Hindu Community" width={864} height={1152} sizes="(max-width: 900px) 86vw, 460px" />
         </a>
         <div className="katha-nights">
           <Countdown startsAt={katha.startsAt} endsAt={katha.endsAt} />
