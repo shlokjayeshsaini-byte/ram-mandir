@@ -47,15 +47,15 @@ export default function KathaPage() {
       </section>
       <section className="section rule-top" id="info">
         <div className="wrap three">
-          <div><h2>Getting there</h2><p className="lead">{katha.venue}, {katha.venueAddress}</p><p>Please note: the Katha is at the Brahma Samaj Hall, not at the mandir.</p><div className="actions"><a className="btn" href={katha.venueMap}>Open in Google Maps</a></div></div>
-          <div><h2>Watch live</h2><p className="lead">On YouTube, at <a href={katha.live.url}>@SandipaniTV</a></p><p>For families abroad and anyone who cannot travel. More about Bhaishri at <a href={katha.web.url}>{katha.web.label}</a>.</p></div>
-          <div><h2>Questions</h2><p className="lead"><a href={`tel:${mandir.phone.replace(/\s/g, "")}`}>{mandir.phoneLocal}</a></p><p>Call the mandir office, or <Link href="/visit#contact">write to us</Link>.</p><div className="actions"><a className="btn btn-line" href={katha.flyer} download>Download the invitation</a></div></div>
+          <div><h2>Getting there</h2><p className="lead">{katha.venue}, {katha.venueAddress}</p><p>Kindly note that the Katha will be held at the Brahma Samaj Hall, not at the mandir.</p><div className="actions"><a className="btn" href={katha.venueMap}>Open in Google Maps</a></div></div>
+          <div><h2>Watch live</h2><p className="lead">On YouTube, at <a href={katha.live.url}>@SandipaniTV</a></p><p>For devotees abroad and those unable to attend in person. To learn more about Pujya Bhaishri, please visit <a href={katha.web.url}>{katha.web.label}</a>.</p></div>
+          <div><h2>Enquiries</h2><p className="lead"><a href={`tel:${mandir.phone.replace(/\s/g, "")}`}>{mandir.phoneLocal}</a></p><p>Please call the mandir office, or <Link href="/visit#contact">write to us</Link>.</p><div className="actions"><a className="btn btn-line" href={katha.flyer} download>Download the invitation</a></div></div>
         </div>
       </section>
       <section className="home-band" id="cause">
         <div className="wrap band-split">
           <div><h2>{retirementHome.title}</h2><p className="milestone">{retirementHome.milestone}</p></div>
-          <div><p className="lead">{retirementHome.body}</p><p>{retirementHome.line} {retirementHome.close}</p><div className="actions"><Link className="btn btn-gold" href="/retirement-home">See the plans</Link></div></div>
+          <div><p className="lead">{retirementHome.body}</p><p>{retirementHome.line} {retirementHome.close}</p><div className="actions"><Link className="btn btn-gold" href="/retirement-home">View the plans</Link></div></div>
         </div>
       </section>
       <section className="section" id="give">

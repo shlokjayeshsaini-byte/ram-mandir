@@ -20,7 +20,7 @@ export function KathaBand({ page = false }: { page?: boolean }) {
             <div><dt>Venue</dt><dd>{katha.venue}</dd><dd>{katha.venueAddress}</dd></div>
           </dl>
           <div className="actions">
-            {page ? null : <Link className="btn btn-gold" href="/katha">See the invitation</Link>}
+            {page ? null : <Link className="btn btn-gold" href="/katha">View the invitation</Link>}
             <a className={page ? "btn btn-gold" : "btn btn-ghost"} href="/calendar/ram-katha.ics" download>Add to my calendar</a>
             <ShareWhatsApp className="btn btn-ghost" text={`${katha.title} by ${katha.speaker}. ${katha.dates}, ${katha.time}, ${katha.venue}, ${katha.venueAddress}. ${katha.welcome}. ${SITE_URL}/katha`} />
           </div>

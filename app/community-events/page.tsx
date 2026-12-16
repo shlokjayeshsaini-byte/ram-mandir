@@ -23,19 +23,19 @@ export const metadata: Metadata = {
 export default function CommunityEvents() {
   return (
     <>
-      <PageHead title="Community events" lead="Something happens at the mandir almost every day. Come to any of it." shot={janmashtami} sections={[["calendar", "Calendar"], ["classes", "Free classes"], ["weekly", "Every week"], ["festivals", "Festivals"]]} />
+      <PageHead title="Community events" lead="Devotees and visitors are warmly invited to join the satsangs, festivals and community programmes held at the mandir." shot={janmashtami} sections={[["calendar", "Calendar"], ["classes", "Free programmes"], ["weekly", "Weekly satsangs"], ["festivals", "Festivals"]]} />
       {kathaIsOn() ? (
-        <section className="katha-strip"><div className="wrap"><p><b>{katha.title}</b> {katha.dates}, {katha.time}</p><Link className="btn btn-gold" href="/katha">See the invitation</Link></div></section>
+        <section className="katha-strip"><div className="wrap"><p><b>{katha.title}</b> {katha.dates}, {katha.time}</p><Link className="btn btn-gold" href="/katha">View the invitation</Link></div></section>
       ) : null}
-      <PageTabs tabs={[["calendar", "Calendar"], ["classes", "Free classes"], ["weekly", "Every week"], ["festivals", "Festivals"]]}>
+      <PageTabs tabs={[["calendar", "Calendar"], ["classes", "Free programmes"], ["weekly", "Weekly satsangs"], ["festivals", "Festivals"]]}>
       <section className="section" id="calendar"><div className="wrap">
         <h2>Calendar</h2>
         <Calendar builtOn={builtOn()} />
-        <div className="actions"><a className="btn" href={`${SITE_URL.replace(/^https?/, "webcal")}/calendar.ics`}>Add it all to my phone</a><a className="btn btn-line" href="/calendar.ics" download>Download the calendar</a></div>
-        <p className="gap-t">Weekly events may change around festivals. If you are travelling far, call {mandir.phoneLocal} first.</p>
+        <div className="actions"><a className="btn" href={`${SITE_URL.replace(/^https?/, "webcal")}/calendar.ics`}>Add the calendar to my phone</a><a className="btn btn-line" href="/calendar.ics" download>Download the calendar</a></div>
+        <p className="gap-t">Weekly programmes may change around festivals. Please call {mandir.phoneLocal} to confirm before you travel.</p>
       </div></section>
       <section className="section rule-top" id="classes"><div className="wrap">
-        <h2>Free classes</h2>
+        <h2>Free community programmes</h2>
         <div className="community">
           {community.map((c) => (
             <article key={c.slug} id={c.slug}>
@@ -43,9 +43,9 @@ export default function CommunityEvents() {
               <div>
                 <h3>{c.name}</h3>
                 <p className="lead"><b>{c.when}</b><br />{c.time}</p>
-                <p>With {c.by}.</p>
+                <p>Offered by {c.by}.</p>
                 {c.points.length ? <><p>Benefits of yoga:</p><ul className="ticks">{c.points.map((p) => <li key={p}>{p}</li>)}</ul></> : <p>{c.text}</p>}
-                {c.phone ? <p>Call <a href={`tel:${c.phone.replace(/\s/g, "")}`}>{c.phone}</a> {c.phoneNote}.</p> : null}
+                {c.phone ? <p>Please call <a href={`tel:${c.phone.replace(/\s/g, "")}`}>{c.phone}</a> {c.phoneNote}.</p> : null}
                 <div className="actions"><a className="btn" href={`/calendar/${c.slug}.ics`} download>Add to my calendar</a><ShareWhatsApp text={`${c.name} at Shree Ram Mandir, Parklands. ${c.when}, ${c.time}. ${SITE_URL}/community-events`} /></div>
               </div>
             </article>
@@ -54,16 +54,16 @@ export default function CommunityEvents() {
       </div></section>
       <section className="section rule-top" id="weekly"><div className="wrap split">
         <div>
-          <h2>Every week</h2>
+          <h2>Weekly satsangs</h2>
           <ul className="weekly">{weekly.map((w) => <li key={w.day}><b>{w.dayName}</b><div><h3>{w.name}</h3><p>{w.detail}</p>{w.time ? <p>{w.time}</p> : null}</div></li>)}</ul>
-          <p>For start times, call <a href={`tel:${mandir.phone.replace(/\s/g, "")}`}>{mandir.phoneLocal}</a>.</p>
+          <p>For start times, please call <a href={`tel:${mandir.phone.replace(/\s/g, "")}`}>{mandir.phoneLocal}</a>.</p>
         </div>
-        <div><Pic shot={sunderkand} sizes="(max-width: 900px) 92vw, 600px" /><h3 className="gap-t">Satsang at your home</h3><p>The Stri Sabha also holds satsangs at the homes of devotees. <Link href="/visit#contact">Ask for a satsang</Link></p></div>
+        <div><Pic shot={sunderkand} sizes="(max-width: 900px) 92vw, 600px" /><h3 className="gap-t">Satsang at your home</h3><p>The Stri Sabha also conducts satsangs at the homes of devotees on request. <Link href="/visit#contact">Request a satsang</Link></p></div>
       </div></section>
       <section className="section rule-top" id="festivals"><div className="wrap">
         <h2>Festivals in 2027</h2>
         <Festivals />
-        <p className="gap-t">Dates follow the New Delhi panchang. The mandir confirms each celebration nearer the time. News and videos are on <a href={mandir.facebook}>Facebook</a>.</p>
+        <p className="gap-t">Dates follow the New Delhi panchang. The mandir confirms each celebration nearer the time. News and videos are shared on <a href={mandir.facebook}>Facebook</a>.</p>
       </div></section>
     </PageTabs>
     </>

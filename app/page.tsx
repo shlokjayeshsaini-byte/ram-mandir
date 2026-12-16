@@ -31,7 +31,7 @@ export default function Home() {
         <div className="wrap hero-copy">
           <p lang="hi" className="hero-hi">जय श्री राम</p>
           <h1>Shree Ram Mandir</h1>
-          <p className="lead">At the heart of Nairobi&apos;s Hindu community since 1919.</p>
+          <p className="lead">Serving the Hindu community of Nairobi with devotion since 1919.</p>
           <div className="actions">
             <Link className="btn" href="/visit">Plan your visit</Link>
             <a className="btn btn-line wide" href={`tel:${mandir.phone.replace(/\s/g, "")}`}>Call {mandir.phoneLocal}</a>
@@ -65,10 +65,10 @@ export default function Home() {
       <section className="inside wide">
         <Pic shot={hall} sizes="100vw" />
         <div className="wrap inside-copy">
-          <h2>Everyone is welcome inside</h2>
+          <h2>All are welcome at the mandir</h2>
           <div>
-            <p className="lead">Come to pray, to sit quietly, or just to see. You do not need to be Hindu, and you do not need to know what to do.</p>
-            <div className="actions"><Link className="btn" href="/visit#first">What to expect on your first visit</Link></div>
+            <p className="lead">We warmly invite devotees, and visitors of every faith, to come for darshan, to pray, or to sit in quiet reflection.</p>
+            <div className="actions"><Link className="btn" href="/visit#first">Guidance for your first visit</Link></div>
           </div>
         </div>
       </section>
@@ -76,9 +76,9 @@ export default function Home() {
       <section className="section">
         <div className="wrap days">
           <div>
-            <h2>What&apos;s on this week</h2>
+            <h2>This week at the mandir</h2>
             <Week builtOn={today} />
-            <div className="actions"><Link className="btn" href="/community-events#calendar">Open the calendar</Link></div>
+            <div className="actions"><Link className="btn" href="/community-events#calendar">View the calendar</Link></div>
           </div>
           <div className="days-photos">
             <Pic shot={sunderkand} sizes="(max-width: 900px) 92vw, 560px" />
@@ -100,13 +100,13 @@ export default function Home() {
         <div className="wrap home-grid">
           <div>
             <h2>A home for our elders</h2>
-            <p className="lead">We plan to build a retirement home right beside the mandir. We know of no other like it in East and Central Africa.</p>
+            <p className="lead">With the blessings of Shree Ram, the mandir plans to build a retirement home beside the temple, where our elders may live with dignity, comfort and care. The mandir knows of no other facility like it in East and Central Africa.</p>
             <dl className="big-facts">
-              <div><dt>beds completely free, for elders who cannot afford to pay</dt><dd>42</dd></div>
-              <div><dt>more beds, in one-bed and two-bed rooms</dt><dd>142</dd></div>
+              <div><dt>beds offered completely free of cost to elders in need</dt><dd>42</dd></div>
+              <div><dt>further beds, in one-bed and two-bed rooms</dt><dd>142</dd></div>
             </dl>
-            <p>There will be a hospital, a temple, a library and a cinema in the same building. The estimated cost is KES 1 billion.</p>
-            <div className="actions"><Link className="btn btn-gold" href="/retirement-home">See the plans</Link><Link className="btn btn-ghost" href="/retirement-home#support">Help to build it</Link></div>
+            <p>The home will include a hospital, a temple for prayers, a library and a cinema theatre. The estimated cost is KES 1 billion.</p>
+            <div className="actions"><Link className="btn btn-gold" href="/retirement-home">View the plans</Link><Link className="btn btn-ghost" href="/retirement-home#support">Support this seva</Link></div>
           </div>
           <Building />
         </div>
@@ -116,9 +116,9 @@ export default function Home() {
         <Pic shot={janmashtami} sizes="100vw" />
         <div className="wrap">
           <p className="caption">Janmashtami at the mandir, 2026</p>
-          <h2>Festivals to look forward to</h2>
+          <h2>Upcoming festivals</h2>
           <Festivals limit={3} />
-          <div className="actions"><Link className="btn btn-line" href="/community-events#festivals">All festivals in 2027</Link><Link className="btn btn-line" href="/gallery">See more photos</Link></div>
+          <div className="actions"><Link className="btn btn-line" href="/community-events#festivals">All festivals in 2027</Link><Link className="btn btn-line" href="/gallery">View photographs</Link></div>
         </div>
       </section>
 
@@ -128,8 +128,8 @@ export default function Home() {
           <Pic shot={pot} sizes="(max-width: 900px) 60vw, 380px" className="seva-b" />
           <div>
             <h2>Food for 2,000 children</h2>
-            <p className="lead">On 12 January 2026 our volunteers prepared a food donation for 2,000 children. The kitchen always has room for another pair of hands.</p>
-            <div className="actions"><Link className="btn" href="/seva">Join the seva</Link></div>
+            <p className="lead">On 12 January 2026 our volunteers prepared a food donation for 2,000 children. Devotees who wish to offer their time in seva are always welcome.</p>
+            <div className="actions"><Link className="btn" href="/seva">Offer your seva</Link></div>
           </div>
         </div>
       </section>
@@ -138,14 +138,14 @@ export default function Home() {
         <div className="wrap give-grid">
           <Pic shot={krishna} sizes="(max-width: 900px) 92vw, 420px" />
           <div>
-            <h2>Support the mandir</h2>
+            <h2>Offer a donation</h2>
             <Mpesa />
-            <p><Link href="/donate">Bank details, and giving from abroad</Link></p>
+            <p><Link href="/donate">Bank details and donations from abroad</Link></p>
           </div>
           <div>
-            <h2>Find us</h2>
+            <h2>Visit the mandir</h2>
             <p className="lead">{mandir.street}, {mandir.city}</p>
-            <p>There are two levels of underground parking.</p>
+            <p>Parking is available on two underground levels.</p>
             <div className="actions"><a className="btn" href={mandir.mapUrl}>Open in Google Maps</a><a className="btn btn-line" href={`tel:${mandir.phone.replace(/\s/g, "")}`}>Call {mandir.phoneLocal}</a></div>
           </div>
         </div>

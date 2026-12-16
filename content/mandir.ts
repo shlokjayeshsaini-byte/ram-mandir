@@ -13,34 +13,34 @@ export const weekly: { day: number; dayName: string; name: string; detail: strin
  * hiding past festivals; `date` is what visitors read.
  */
 export const festivals: { name: string; date: string; on: string; from?: string; to?: string; note: string }[] = [
-  { name: "Makar Sankranti", date: "14 January 2027", on: "2027-01-14", note: "The sun turns north. The first evening of the Ram Katha falls on the same day." },
-  { name: "Maha Shivratri", date: "6 March 2027", on: "2027-03-06", note: "The night of Lord Shiva." },
-  { name: "Holi", date: "22 March 2027", on: "2027-03-22", note: "Holika Dahan is the evening before, 21 March." },
-  { name: "Ram Navmi", date: "15 April 2027", on: "2027-04-15", note: "The birth of Lord Ram." },
-  { name: "Hanuman Jayanti", date: "20 April 2027", on: "2027-04-20", note: "The birth of Hanumanji." },
-  { name: "Janmashtami", date: "24 to 25 August 2027", on: "2027-08-25", from: "2027-08-24", note: "Midnight celebration of the birth of Lord Krishna." },
-  { name: "Navratri", date: "From 30 September 2027", on: "2027-10-08", from: "2027-09-30", note: "Nine nights, held in the Ram Krishna Hall." },
-  { name: "Dussehra", date: "9 October 2027", on: "2027-10-09", note: "Devotees dress as Ram, Laxman and Hanumanji." },
-  { name: "Diwali and New Year", date: "29 October 2027", on: "2027-10-30", from: "2027-10-29", to: "2027-10-29", note: "The festival of lights, then the Hindu new year." },
+  { name: "Makar Sankranti", date: "14 January 2027", on: "2027-01-14", note: "The sun begins its northward journey. The Ram Katha opens on the same evening." },
+  { name: "Maha Shivratri", date: "6 March 2027", on: "2027-03-06", note: "The sacred night of Bhagwan Shiva." },
+  { name: "Holi", date: "22 March 2027", on: "2027-03-22", note: "The festival of colours. Holika Dahan is on the evening of 21 March." },
+  { name: "Ram Navmi", date: "15 April 2027", on: "2027-04-15", note: "The birth of Bhagwan Shree Ram." },
+  { name: "Hanuman Jayanti", date: "20 April 2027", on: "2027-04-20", note: "The birth of Shree Hanumanji." },
+  { name: "Janmashtami", date: "24 to 25 August 2027", on: "2027-08-25", from: "2027-08-24", note: "The birth of Bhagwan Shree Krishna, celebrated at midnight." },
+  { name: "Navratri", date: "From 30 September 2027", on: "2027-10-08", from: "2027-09-30", note: "Nine nights of devotion to Mataji, held in the Ram Krishna Hall." },
+  { name: "Dussehra", date: "9 October 2027", on: "2027-10-09", note: "The victory of Bhagwan Shree Ram. Devotees come dressed as Shree Ram, Lakshmanji and Hanumanji." },
+  { name: "Diwali and New Year", date: "29 October 2027", on: "2027-10-30", from: "2027-10-29", to: "2027-10-29", note: "The festival of lights, followed by the Hindu New Year." },
 ];
 
 export const deities = [
-  "Ram Pariwar", "Ganeshji", "Hanumanji", "Radha Krishna", "Ambe Maa", "Gayatri Maa", "Lakshmi Narayan",
-  "Shiva Linga", "Shankar Parvati Parivar", "Lord Ayyappa", "Mahavir Swami", "Jalaram Bapa", "Ramdev Pir", "Sai Baba",
-  "Dattatrey", "Garudji", "Ganga Mata", "Shitla Mataji", "Baliya Dev", "Nag Dev", "Gau Mata",
+  "Shree Ram Parivar", "Shree Ganeshji", "Shree Hanumanji", "Shree Radha Krishna", "Ambe Maa", "Gayatri Maa", "Shree Lakshmi Narayan",
+  "Shiva Linga", "Shree Shankar Parvati Parivar", "Lord Ayyappa", "Mahavir Swami", "Jalaram Bapa", "Ramdev Pir", "Shree Sai Baba",
+  "Shree Dattatrey", "Garudji", "Ganga Mata", "Shitla Mataji", "Baliya Dev", "Nag Dev", "Gau Mata",
 ];
 
 export const history: { when: string; title: string; text: string }[] = [
   { when: "1919", title: "A foundation stone in Eastleigh", text: "The Marwari Rajputana community of Nairobi raised funds in memory of Maharajah Sumair Singh of Jodhpur and laid the foundation stone of Shree Ram Mandir at Eastleigh, Section III." },
   { when: "August 1955", title: "The Stri Sabha", text: "The pioneer members of the women's group became active. They later raised money to buy the vacant plot in front of the temple for community and charitable work, where around 500 children were fed every Sunday." },
   { when: "28 July 1993", title: "A new site in Parklands", text: "The mandir bought its present site that year, and the Kumbh Pooja was performed there." },
-  { when: "21 February 1994", title: "The move", text: "The temple moved to Parklands under the chairmanship of Shri Pravinbhai Dodhia (Batukbhai). Pranpratishtha was performed the next day." },
+  { when: "21 February 1994", title: "The mandir moves to Parklands", text: "The mandir moved to Parklands under the chairmanship of Shri Pravinbhai Dodhia (Batukbhai). Pranpratishtha was performed the next day." },
   { when: "9 November 1997", title: "Ram Krishna Hall and Vivek Kutir", text: "Both were officially opened." },
-  { when: "9 December 2001", title: "A foundation stone for Lord Ayyappa", text: "Members of the Sri Ayyappa Seva Samaj asked the mandir for a place to build their temple after a Hanuman Chalisa evening, and the mandir agreed at once. The foundation stone was laid within the mandir grounds." },
-  { when: "21 April 2002", title: "The present temple opens", text: "The Stri Sabha performed the door opening of the renovated temple. It stands on 16 pillars, and families of devotees and well-wishers performed the pillar ceremonies." },
+  { when: "9 December 2001", title: "A foundation stone for Lord Ayyappa", text: "Members of the Sri Ayyappa Seva Samaj asked the mandir for a place to build their temple after a Hanuman Chalisa evening, and the mandir gladly agreed. The foundation stone was laid within the mandir grounds." },
+  { when: "21 April 2002", title: "The present temple opens", text: "The Stri Sabha performed the opening of the doors of the renovated temple. It stands on 16 pillars, and families of devotees and well-wishers performed the pillar ceremonies." },
   { when: "26 May 2002", title: "The Ayyappa temple", text: "Pranpratishtha of the Lord Ayyappa temple, beside the Havan Kund. The mandir's records describe it as the first of its kind on the African continent." },
   { when: "January 2024", title: "Celebrating with Ayodhya", text: "Three days of celebration in Parklands marked the opening of the Ram temple in Ayodhya. Dr Umesh Saini, a trustee, was installed as chairman of the mandir." },
-  { when: "December 2025", title: "Diwali recognised by the world", text: "India's Minister of State for External Affairs, Kirti Vardhan Singh, joined celebrations at the mandir to mark UNESCO's recognition of Diwali as part of the heritage of humanity." },
+  { when: "December 2025", title: "Diwali honoured by UNESCO", text: "India's Minister of State for External Affairs, Kirti Vardhan Singh, joined celebrations at the mandir to mark UNESCO's recognition of Diwali as part of the heritage of humanity." },
 ];
 
 export const founders = [

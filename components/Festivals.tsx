@@ -6,7 +6,7 @@ const nairobiToday = () => new Date(Date.now() + 3 * 3_600_000).toISOString().sl
 export function Festivals({ limit }: { limit?: number }) {
   const today = nairobiToday();
   const next = festivals.filter((f) => f.on >= today).slice(0, limit);
-  if (!next.length) return <p>The dates for the coming year will be posted here. Until then, follow the mandir on Facebook.</p>;
+  if (!next.length) return <p>The festival dates for the coming year will be announced here. Until then, please follow the mandir on Facebook.</p>;
   return (
     <ul className="festivals">
       {next.map((f) => (

@@ -14,7 +14,7 @@ export default function About() {
   return (
     <>
       <MandirNav here="/about" />
-      <PageHead title="From Eastleigh to Parklands" lead="More than a hundred years of prayer, festivals and service in Nairobi." shot={spires} sections={[["history", "History"], ["buildings", "The buildings"], ["people", "The people"]]} />
+      <PageHead title="From Eastleigh to Parklands" lead="More than a century of worship, culture and service to the community in Nairobi." shot={spires} sections={[["history", "History"], ["buildings", "The buildings"], ["people", "The people"]]} />
       <PageTabs tabs={[["history", "History"], ["buildings", "Buildings"], ["people", "People"]]}>
       <section className="section" id="history"><div className="wrap">
         <h2>History</h2>
@@ -22,10 +22,10 @@ export default function About() {
         <p className="gap-t">The sale of the Eastleigh plot later paid for residential flats on Desai Road.</p>
       </div></section>
       <section className="inside" id="buildings"><Pic shot={hall} sizes="100vw" />
-        <div className="wrap"><h2 className="gap-t">The buildings</h2><dl className="places">{places.map((p) => <div key={p.name}><dt>{p.name}</dt><dd>{p.text}</dd></div>)}</dl><p className="gap-t">More about the Ayyappa temple at <a href="https://ayyappakenya.org">ayyappakenya.org</a>.</p></div>
+        <div className="wrap"><h2 className="gap-t">The buildings</h2><dl className="places">{places.map((p) => <div key={p.name}><dt>{p.name}</dt><dd>{p.text}</dd></div>)}</dl><p className="gap-t">To learn more about the Sri Ayyappa temple, please visit <a href="https://ayyappakenya.org">ayyappakenya.org</a>.</p></div>
       </section>
       <section className="section" id="people"><div className="wrap">
-        <h2>The people</h2>
+        <h2>Those who serve the mandir</h2>
         <p className="lead">The mandir is sustained by its Chairman and Managing Committee, the Stri Sabha, the Trustees, the families of the founder members, devotees, volunteers and well-wishers.</p>
         <h3 className="gap-t">Among our trustees</h3>
         <ul className="wall">{trustees.map((n) => <li key={n}>{n}</li>)}</ul>

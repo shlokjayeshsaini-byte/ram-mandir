@@ -4,4 +4,4 @@
  * 2024 (Dr Umesh Saini); the mandir's youth committee chair (Jayesh Saini).
  * Add the rest of the board here once the committee supplies the list.
  */
-export const trustees = ["Dr Umesh Saini", "Jayesh Saini", "Dr Bimal Kantaria"];
+export const trustees = ["Dr Umesh Saini", "Shri Jayesh Saini", "Dr Bimal Kantaria"];

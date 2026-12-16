@@ -13,7 +13,7 @@ export default async function AppPage() {
     <section className="section app-page"><div className="wrap">
       <div>
         <h1>The mandir on your phone</h1>
-        <p className="lead">See what is on today, take darshan, look through photos and find the Paybill number. Pages you have opened still work when the signal is weak.</p>
+        <p className="lead">Keep darshan, the mandir calendar, photographs and donation details with you. Pages you have already visited remain available when the signal is weak.</p>
         {stores ? (
           <div className="actions">{nativeApp.appStoreUrl ? <a className="btn" href={nativeApp.appStoreUrl}>iPhone: App Store</a> : null}{nativeApp.playStoreUrl ? <a className="btn" href={nativeApp.playStoreUrl}>Android: Google Play</a> : null}</div>
         ) : (
@@ -26,7 +26,7 @@ export default async function AppPage() {
           </>
         )}
       </div>
-      <figure className="qr"><div role="img" aria-label="QR code that opens this page on a phone" dangerouslySetInnerHTML={{ __html: qr }} /><figcaption>On a computer? Point your phone&apos;s camera here.</figcaption></figure>
+      <figure className="qr"><div role="img" aria-label="QR code that opens this page on a phone" dangerouslySetInnerHTML={{ __html: qr }} /><figcaption>To open this page on your phone, scan this code with its camera.</figcaption></figure>
     </div></section>
   );
 }

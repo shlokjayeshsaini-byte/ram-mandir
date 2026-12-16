@@ -18,14 +18,14 @@ export const community = [
   {
     slug: "reiki", name: "Free Reiki treatment", by: "the Lotus Healing Seva Group", day: 3, when: "Every Wednesday", start: "10:00", end: "11:30",
     time: "10:00 am to 11:30 am", poster: "/events/reiki.jpg", width: 1084, height: 1353,
-    text: "Free Reiki sessions offered as seva by the Lotus Healing Seva Group.", points: [] as string[], phone: null as string | null, phoneNote: "",
+    text: "The sessions are offered as seva, free of charge.", points: [] as string[], phone: null as string | null, phoneNote: "",
   },
   {
     slug: "yoga", name: "Free yoga class", by: "Swati Patil, certified Hath Yoga instructor", day: 4, when: "Every Thursday", start: "11:00", end: "12:00",
     time: "11:00 am to 12 noon", poster: "/events/yoga.jpg", width: 720, height: 1280,
     text: "A weekly Hath Yoga class in the mandir hall.",
     points: ["Reduces stress and anxiety", "Improves balance and coordination", "Builds strength and endurance", "Boosts mood and energy levels"],
-    phone: "+254 733 811 941", phoneNote: "to register, or to ask about the class or personalised sessions",
+    phone: "+254 733 811 941", phoneNote: "to register, or to enquire about the class or personalised sessions",
   },
 ];
 

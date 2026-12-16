@@ -40,7 +40,7 @@ export function Bell() {
           <path d="M22 24q-4 6-4 20" stroke="#fbe3a6" strokeWidth="3" fill="none" strokeLinecap="round" />
         </g>
       </svg>
-      <span>Ring the temple bell</span>
+      <span>Sound the mandir bell</span>
     </button>
   );
 }

@@ -417,7 +417,7 @@ summary { padding: 20px 0; font-weight: 600; font-size: 1.25rem; cursor: pointer
   .floors li { grid-template-columns: 1fr; padding-left: 18px; }
   .floors .floor-homes { padding-block: 48px; }
   .community article { grid-template-columns: 1fr; }
-  .community article > a img { max-width: 300px; }
+  .community article > a img { width: 100%; max-width: 340px; }
   .bank dl div, .form { grid-template-columns: 1fr; }
   .names { columns: 1; }
   .footer nav { grid-template-columns: 1fr 1fr; }
@@ -512,7 +512,7 @@ summary { padding: 20px 0; font-weight: 600; font-size: 1.25rem; cursor: pointer
   .festivals .when { font-size: 1.375rem; margin: 0; }
   .festivals p:last-child { font-size: 1.0625rem; margin: 0; }
   .community { gap: 36px; margin-top: 1rem; }
-  .community article { grid-template-columns: 110px 1fr; gap: 16px; }
+  .community article { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .community h3 { font-size: 1.625rem; }
   .community article .ticks, .community article .ticks + p ~ p { font-size: 1.0625rem; }
   .steps { gap: 18px; }

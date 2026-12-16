@@ -44,8 +44,8 @@ export function Darshan() {
         <div className="wrap darshan-grid">
           <div className="darshan-copy">
             <h2 id="darshan-title">Come for darshan</h2>
-            <p className="lead">Darshan means to see, and be seen by, the divine. At the heart of the mandir stand Ram, Sita and Laxman, with Hanumanji at their side.</p>
-            <div className="actions"><Link className="btn" href="/darshan">See all the shrines</Link></div>
+            <p className="lead">Darshan is the blessing of seeing, and being seen by, the divine. In the main shrine stand Shree Ram, Sita Mata and Lakshmanji, with Hanumanji in devotion beside them.</p>
+            <div className="actions"><Link className="btn" href="/darshan">View all the shrines</Link></div>
             <Bell />
           </div>
           <figure className="sanctum">

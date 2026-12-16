@@ -48,7 +48,7 @@ export function Building() {
           {[0, 1, 2].map((b) => <g key={b}><rect x="20" y={y + 10 + b * 38} width={W - 40} height="34" fill="#12125e" /><path d={Array.from({ length: 6 }, (_, c) => `M${48 + c * 62} ${y + 36 + b * 38}v-8l7-8h22l8 8h5v8z`).join("")} fill="#5a5ac8" /></g>)}
         </g>
       </svg>
-      <figcaption>An illustration, not the architect&apos;s drawing</figcaption>
+      <figcaption>For illustration only. This is not the architect&apos;s drawing.</figcaption>
     </figure>
   );
 }

@@ -35,7 +35,7 @@ export function ContactForm() {
   });
   const error = (name: ContactField) => (errors[name] ? <p className="field-error" id={`${id}-${name}-error`}>{errors[name]}</p> : null);
 
-  if (status === "sent") return <p role="status" className="form-note">Your message has been sent. The mandir will reply by email.</p>;
+  if (status === "sent") return <p role="status" className="form-note">Thank you. Your message has been sent, and the mandir will reply by email.</p>;
   return (
     <form onSubmit={onSubmit} noValidate className="form">
       <div><label htmlFor={`${id}-name`}>Your name</label><input {...props("name")} autoComplete="name" />{error("name")}</div>
@@ -46,7 +46,7 @@ export function ContactForm() {
       <div className="trap" aria-hidden="true"><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
       <div className="full">
         <button className="btn" disabled={status === "sending"}>{status === "sending" ? "Sending" : "Send message"}</button>
-        {status === "failed" ? <p role="alert" className="field-error">Your message was not sent. Email <a href={`mailto:${mandir.email}`}>{mandir.email}</a> instead.</p> : null}
+        {status === "failed" ? <p role="alert" className="field-error">Your message could not be sent. Please email <a href={`mailto:${mandir.email}`}>{mandir.email}</a> instead.</p> : null}
       </div>
     </form>
   );
