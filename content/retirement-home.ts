@@ -43,6 +43,7 @@ export const project = {
   architects: "Constru Consultants Ltd., Architects and Urban Designers",
   developer: "Trustees of Shree Ram Mandir Marwadi Rajputara Community",
   planNote: "Concept layouts of November 2026, subject to client and statutory approvals. Areas and counts are indicative.",
+  video: { youtube: "K-ZiW-n9wQ8", title: "A walk through the proposed Shree Ram Mandir Community Centre", length: "4 min 37 s", credit: "Computer-generated walkthrough of the proposed building, by Immersia Visuals" },
   brochure: "/documents/shree-ram-mandir-community-centre.pdf",
   decision: "The project was approved unanimously at the special general meeting held at the mandir on 10 November. The meeting appointed Shri Gopakumar, trustee of the Sri Ayyappa temple, as chairman of the project.",
   roles: ["CEO and project manager", "Finance assistant", "Brand ambassador"],
