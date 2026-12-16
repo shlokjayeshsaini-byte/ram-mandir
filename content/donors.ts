@@ -9,14 +9,13 @@
 export type Donor = { name: string; note?: string; gift?: string };
 export type DonorTier = { id: string; title: string; about: string | null; donors: Donor[] };
 
-/** Copied from the donors' board at the mandir, in its order and spelling. */
+/** From the donors' board at the mandir, in its order and spelling. Jayesh & Shalya Saini added at the request of the mandir. */
 const kitchen = (...names: string[]): Donor[] => names.map((name) => ({ name, gift: "for the 2024 kitchen renovation project" }));
 
 export const donorTiers: DonorTier[] = [
   { id: "platinum", title: "Platinum", about: null, donors: [
     { name: "Dr Umesh Chandra Saini" },
-    { name: "Shalya Saini" },
-    ...kitchen("Krishna Saini", "Sarla Rajnikant Kantaria & Family", "Jagat & Mitesh Shah"),
+    ...kitchen("Krishna Saini", "Jayesh & Shalya Saini", "Sarla Rajnikant Kantaria & Family", "Jagat & Mitesh Shah"),
   ] },
   { id: "gold", title: "Gold", about: null, donors: kitchen("Ayappa Seva Samaj", "Shri B S B Rao", "Mahendra Patel") },
   { id: "silver", title: "Silver", about: null, donors: kitchen("Stree Sabha Shree Ram Mandir", "Juja Blocks", "Kalpesh Patel & Kalpana Patel", "Anish & Monish Patel", "Naran Kanji Halai", "Nikita Mukesh Kerai") },
