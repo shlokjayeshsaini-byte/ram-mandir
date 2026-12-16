@@ -1,3 +1,4 @@
+import { nb } from "@/lib/nb";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { katha, kathaIsOn } from "@/content/katha";
@@ -71,7 +72,7 @@ export default function RetirementHome() {
 
       <section className="section rule-top" id="people"><div className="wrap split">
         <div><h2>Project leadership</h2><p>The developer is the {project.developer}. The architects are {project.architects}.</p><p>{project.decision}</p><p>It also approved three appointments to carry out the project:</p><ul className="ticks">{project.roles.map((r) => <li key={r}>{r}</li>)}</ul></div>
-        <div><h2>Bhumi Poojan</h2><p className="lead">{project.bhumiPoojan}</p>{kathaIsOn() ? <p>The <Link href="/katha">{katha.title}</Link>, {katha.dates}, is held in support of the project.</p> : null}</div>
+        <div><h2>Bhumi Poojan</h2><p className="lead">{project.bhumiPoojan}</p>{kathaIsOn() ? <p>The <Link href="/katha">{katha.title}</Link>, {nb(katha.dates)}, is held in support of the project.</p> : null}</div>
       </div></section>
 
       <section className="section rule-top" id="support"><div className="wrap">

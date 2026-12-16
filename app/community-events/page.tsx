@@ -1,3 +1,4 @@
+import { nb } from "@/lib/nb";
 import type { Metadata } from "next";
 import { Photo } from "@/components/Photo";
 import Link from "next/link";
@@ -25,7 +26,7 @@ export default function CommunityEvents() {
     <>
       <PageHead title="Community events" lead="Devotees and visitors are warmly invited to join the satsangs, festivals and community programmes held at the mandir." shot={janmashtami} sections={[["calendar", "Calendar"], ["classes", "Free programmes"], ["weekly", "Weekly satsangs"], ["festivals", "Festivals"]]} />
       {kathaIsOn() ? (
-        <section className="katha-strip"><div className="wrap"><p><b>{katha.title}</b> {katha.dates}, {katha.time}</p><Link className="btn btn-gold" href="/katha">View the invitation</Link></div></section>
+        <section className="katha-strip"><div className="wrap"><p><b>{katha.title}</b> <span>{nb(katha.dates)},</span> <span>{nb(katha.time)}</span></p><Link className="btn btn-gold" href="/katha">View the invitation</Link></div></section>
       ) : null}
       <PageTabs tabs={[["calendar", "Calendar"], ["classes", "Free programmes"], ["weekly", "Weekly satsangs"], ["festivals", "Festivals"]]}>
       <section className="section" id="calendar"><div className="wrap">
@@ -43,7 +44,7 @@ export default function CommunityEvents() {
               <a href={c.poster} aria-label={`Open the ${c.name} flyer full size`}><Photo src={c.poster} alt={`${c.name} flyer: ${c.when.toLowerCase()}, ${c.time}, Shree Ram Mandir`} width={c.width} height={c.height} sizes="(max-width: 700px) 90vw, 300px" /></a>
               <div>
                 <h3>{c.name}</h3>
-                <p className="lead"><b>{c.when}</b><br />{c.time}</p>
+                <p className="lead"><b>{c.when}</b><br />{nb(c.time)}</p>
                 <p>Offered by {c.by}.</p>
                 {c.points.length ? <><p>Benefits of yoga:</p><ul className="ticks">{c.points.map((p) => <li key={p}>{p}</li>)}</ul></> : <p>{c.text}</p>}
                 {c.phone ? <p>Please call <a href={`tel:${c.phone.replace(/\s/g, "")}`}>{c.phone}</a> {c.phoneNote}.</p> : null}

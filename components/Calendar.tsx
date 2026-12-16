@@ -1,4 +1,5 @@
 "use client";
+import { nb } from "@/lib/nb";
 import Link from "next/link";
 import { aartiLine } from "@/content/site";
 import { useState, useSyncExternalStore } from "react";
@@ -77,7 +78,7 @@ export function Calendar({ builtOn }: { builtOn: string }) {
               {chosen.map((e) => (
                 <li key={e.slug}>
                   <p className="cal-name"><i className={`dot dot-${e.kind}`} /><Link href={e.href}>{e.name}</Link></p>
-                  <p>{e.time ?? (e.kind === "festival" ? "The mandir will announce the programme" : "Please call the mandir for the start time")}</p>
+                  <p>{(e.time && nb(e.time)) ?? (e.kind === "festival" ? "The mandir will announce the programme" : "Please call the mandir for the start time")}</p>
                   <p>{e.place}</p>
                   <p><a href={`/calendar/${e.slug}.ics`} download aria-label={`Add ${e.name} to your calendar`}>Add to my calendar</a></p>
                 </li>

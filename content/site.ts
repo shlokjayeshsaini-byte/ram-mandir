@@ -45,7 +45,7 @@ export const giving = {
   ],
 };
 
-export const aartiLine = `every day at ${mandir.aarti.join(" and ")}`;
+export const aartiLine = `every day at ${mandir.aarti.map((t) => t.replace(" ", "\u00a0")).join(" and ")}`;
 
 /** At most five, in plain words. Everything else sits under "Our mandir". */
 export const nav = [

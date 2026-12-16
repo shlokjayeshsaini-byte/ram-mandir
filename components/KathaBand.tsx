@@ -1,3 +1,4 @@
+import { nb } from "@/lib/nb";
 import { Photo } from "@/components/Photo";
 import Link from "next/link";
 import { katha } from "@/content/katha";
@@ -16,7 +17,7 @@ export function KathaBand({ page = false }: { page?: boolean }) {
           <p className="katha-by">by {katha.speaker}</p>
           <p className="katha-dates"><span>14 to 20</span> January 2027</p>
           <dl className="katha-facts">
-            <div><dt>Time</dt><dd>{katha.time}</dd><dd>{katha.after}</dd></div>
+            <div><dt>Time</dt><dd>{nb(katha.time)}</dd><dd>{katha.after}</dd></div>
             <div><dt>Venue</dt><dd>{katha.venue}</dd><dd>{katha.venueAddress}</dd></div>
           </dl>
           <div className="actions">

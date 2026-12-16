@@ -1,3 +1,4 @@
+import { nb } from "@/lib/nb";
 import { festivals } from "@/content/mandir";
 
 /** Today's date in Nairobi, YYYY-MM-DD. */
@@ -10,7 +11,7 @@ export function Festivals({ limit }: { limit?: number }) {
   return (
     <ul className="festivals">
       {next.map((f) => (
-        <li key={f.name}><h3>{f.name}</h3><p className="when">{f.date}</p><p>{f.note}</p></li>
+        <li key={f.name}><h3>{f.name}</h3><p className="when">{nb(f.date)}</p><p>{f.note}</p></li>
       ))}
     </ul>
   );

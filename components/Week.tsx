@@ -1,4 +1,5 @@
 "use client";
+import { nb } from "@/lib/nb";
 import Link from "next/link";
 import { useSyncExternalStore } from "react";
 import { addDays, entriesOn } from "@/content/events";
@@ -16,7 +17,7 @@ export function Week({ builtOn }: { builtOn: string }) {
         return (
           <li key={iso} className={i ? undefined : "is-today"}>
             <p className="week-day"><b>{i === 0 ? "Today" : i === 1 ? "Tomorrow" : say(iso, { weekday: "long" })}</b><span>{say(iso, { day: "numeric", month: "long" })}</span></p>
-            <div>{list.length ? list.map((e) => <p key={e.slug}><Link href={e.href}>{e.name}</Link><span>{e.time ?? (e.kind === "satsang" ? "Please call for the time" : "")}</span></p>) : <p className="week-none">Morning and evening aarti</p>}</div>
+            <div>{list.length ? list.map((e) => <p key={e.slug}><Link href={e.href}>{e.name}</Link><span>{(e.time && nb(e.time)) ?? (e.kind === "satsang" ? "Please call for the time" : "")}</span></p>) : <p className="week-none">Morning and evening aarti</p>}</div>
           </li>
         );
       })}
@@ -35,7 +36,7 @@ export function TodayLine({ builtOn }: { builtOn: string }) {
     const iso = addDays(today, n);
     const left = entriesOn(iso).filter((x) => n > 0 || !x.end || x.end > now.slice(11));
     const e = left.find((x) => x.kind === "katha") ?? left.find((x) => x.time) ?? left[0];
-    if (e) return <p className="today-line"><b>{n === 0 ? "Today" : n === 1 ? "Tomorrow" : say(iso, { weekday: "long" })}</b><Link href={e.href}>{e.name}</Link>{e.time ? <span>{e.time}</span> : null}</p>;
+    if (e) return <p className="today-line"><b>{n === 0 ? "Today" : n === 1 ? "Tomorrow" : say(iso, { weekday: "long" })}</b><Link href={e.href}>{e.name}</Link>{e.time ? <span>{e.time ? nb(e.time) : null}</span> : null}</p>;
   }
   return null;
 }

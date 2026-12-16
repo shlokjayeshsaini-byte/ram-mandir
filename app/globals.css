@@ -28,6 +28,8 @@ body { margin: 0; background: #fff; color: var(--ink); font: 400 1.1875rem/1.6 v
 img, svg { display: block; max-width: 100%; height: auto; }
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
+p, li, dd, dt, figcaption { text-wrap: pretty; }
+h3, .lead, .milestone, .shot-caption, .big-facts dt { text-wrap: balance; }
 h1, h2 { font-family: var(--display); font-weight: 400; line-height: 1.08; letter-spacing: -.012em; color: var(--deep); text-wrap: balance; }
 h1 { font-size: clamp(2.75rem, 1.7rem + 4.4vw, 5.5rem); }
 h2 { font-size: clamp(2.125rem, 1.5rem + 2.5vw, 3.5rem); margin-bottom: 1.25rem; }
@@ -531,6 +533,18 @@ summary { padding: 20px 0; font-weight: 600; font-size: 1.25rem; cursor: pointer
   .tabs { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; position: sticky; top: var(--head); z-index: 15; background: #fff; padding: 12px var(--pad); border-bottom: 1px solid var(--line); }
   .tabs::-webkit-scrollbar { display: none; }
   .katha-strip b { display: block; margin: 0 0 4px; }
+  .katha-strip p span { display: block; }
+  .sanctum figcaption b { display: block; margin: 0; }
+  .sanctum figcaption span { font-size: 1.375rem; }
+  .milestone { font-size: 1.1875rem; }
+  .band-split { gap: 12px; }
+  .darshan-head h1 { margin-bottom: .75rem; }
+  .cal-filter { display: grid; grid-template-columns: auto 1fr; gap: 0 20px; }
+  .cal-filter label { gap: 8px; white-space: nowrap; }
+  .cal-filter input { flex: none; }
+  [data-tabs] > section#buildings { padding-bottom: 48px; }
+  .split:has(> details) { gap: 0; }
+  .split > details + details { border-top: 0; }
   .tabs button { flex: none; min-height: 48px; padding: 6px 18px 4px; font: 600 1.0625rem var(--body); color: var(--deep); background: #fff; border: 1px solid var(--deep); border-radius: 4px; }
   .tabs button[aria-pressed="true"] { background: var(--bhagwa); border-color: var(--bhagwa); color: var(--ink); }
   [data-tabs] > section { scroll-margin-top: 56px; }

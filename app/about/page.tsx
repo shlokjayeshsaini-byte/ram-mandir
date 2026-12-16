@@ -1,3 +1,4 @@
+import { nb } from "@/lib/nb";
 import type { Metadata } from "next";
 import { founders, history, places, striSabha } from "@/content/mandir";
 import { gratitude, trustees } from "@/content/people";
@@ -18,7 +19,7 @@ export default function About() {
       <PageTabs tabs={[["history", "History"], ["buildings", "Buildings"], ["people", "People"]]}>
       <section className="section" id="history"><div className="wrap">
         <h2>History</h2>
-        <ol className="timeline">{history.map((h) => <li key={h.when}><p>{h.when}</p><div><h3>{h.title}</h3><p>{h.text}</p></div></li>)}</ol>
+        <ol className="timeline">{history.map((h) => <li key={h.when}><p>{nb(h.when)}</p><div><h3>{h.title}</h3><p>{h.text}</p></div></li>)}</ol>
         <p className="gap-t">The sale of the Eastleigh plot later paid for residential flats on Desai Road.</p>
       </div></section>
       <section className="inside" id="buildings"><Pic shot={hall} sizes="100vw" />
