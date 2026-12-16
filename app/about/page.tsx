@@ -29,13 +29,11 @@ export default function About() {
         <p className="lead">The mandir is sustained by its Chairman and Managing Committee, the Stri Sabha, the Trustees, the families of the founder members, devotees, volunteers and well-wishers.</p>
         <h3 className="gap-t">Our trustees</h3>
         <ul className="wall">{trustees.map((n) => <li key={n}>{n}</li>)}</ul>
-        <h3 className="gap-t">With gratitude</h3>
-        <p className="statement">{gratitude.name}</p>
-        <p className="lead">{gratitude.text}</p>
         <div className="split gap-t">
           <details><summary>Founder members ({founders.length})</summary><ul className="names">{founders.map((n) => <li key={n}>{n}</li>)}</ul></details>
           <details><summary>Pioneers of the Stri Sabha, from August 1955 ({striSabha.length})</summary><ul className="names">{striSabha.map((n) => <li key={n}>{n}</li>)}</ul></details>
         </div>
+        <div className="gratitude gap-t"><h3>With gratitude</h3><p><b>{gratitude.name}</b></p><p>{gratitude.text}</p></div>
       </div></section>
     </PageTabs>
     </>
