@@ -1,15 +1,22 @@
 import { project } from "./retirement-home";
 
 /**
- * The donation tracker. To update it, set `raised` (in shillings) and `asOf` from
- * the mandir's own records, for example raised: 25_000_000, asOf: "31 January 2027".
- * While `raised` is null the page says the total will follow, and shows no figure.
+ * The donation tracker. Add each amount the mandir records for the senior home, in
+ * shillings, and change `asOf` to the date of the update. The total adds itself up.
+ * With no entries the page says the total will follow, and shows no figure.
  */
-export const tracker: { name: string; goal: number; raised: number | null; asOf: string | null } = {
+const entries: { from: string; amount: number }[] = [
+  { from: "Dr Umesh Chandra Saini & Krishna Saini", amount: 100_000_000 },
+  { from: "Jayesh & Shalya Saini", amount: 100_000_000 },
+  { from: "Sale of the mandir’s former apartments", amount: 130_000_000 },
+];
+
+export const tracker = {
   name: project.name,
   goal: 1_000_000_000,
-  raised: null,
-  asOf: null,
+  raised: entries.length ? entries.reduce((sum, e) => sum + e.amount, 0) : null,
+  asOf: "16 December 2026" as string | null,
+  entries,
 };
 
 /** The building, lowest level first: three basements, two ground floors and eleven floors. */

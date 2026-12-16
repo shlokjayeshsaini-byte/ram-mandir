@@ -307,6 +307,9 @@ main:focus { outline: none; }
 .track-facts dt { font-weight: 600; }
 .track-facts dd { font: 400 clamp(2.75rem, 1.700rem + 4vw, 5rem)/1.05 var(--display); color: var(--deep); letter-spacing: -.02em; }
 .track-facts .track-soon { font-size: clamp(2rem, 1.500rem + 2vw, 3rem); letter-spacing: 0; }
+.track-list { margin-block: 1.25rem 1.5rem; border-top: 1px solid var(--line); list-style: none; }
+.track-list li { display: flex; justify-content: space-between; gap: 20px; padding-block: 12px 10px; border-bottom: 1px solid var(--line); line-height: 1.35; }
+.track-list b { font-weight: 600; color: var(--deep); white-space: nowrap; }
 .level { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: 18px; align-items: center; }
 .level-box { display: block; height: 34px; margin-top: 5px; border: 2px solid var(--shade); border-radius: 2px; background: color-mix(in srgb, var(--shade) 14%, #fff); overflow: hidden; }
 .level-box i { display: block; height: 100%; background: var(--shade); }
