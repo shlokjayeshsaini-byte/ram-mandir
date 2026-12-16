@@ -4,7 +4,7 @@
 
     GET https://www.srmnairobi.com/api/app
 
-It returns JSON with `version: 1`: `mandir`, `giving` (`mpesa` for the Katha and daily activities, `mpesaProject` for the senior home), `katha`, `calendar`, `community`, `weekly`, `festivals`, `seniorHome`, `darshan`, `albums`, `deities`, `history`, `trustees`, `donors` (tiers, highest first). Picture and page addresses are complete links. No key is needed and any origin may read it. Read it when the app opens and keep the last copy for offline use.
+It returns JSON with `version: 1`: `mandir`, `giving` (`mpesa` for the Katha and daily activities, `mpesaProject` for the senior home), `katha`, `calendar`, `community`, `weekly`, `festivals`, `seniorHome`, `darshan`, `albums`, `deities`, `history`, `trustees`, `donors` (tiers, highest first), `donorLists` (donors of past projects), `donations` (the tracker; `raised: null` means no total has been announced). Picture and page addresses are complete links. No key is needed and any origin may read it. Read it when the app opens and keep the last copy for offline use.
 
 Calendar entries are either weekly (`day`, 0 is Sunday) or dated (`from`, `to`). `start` and `end` are Nairobi times. `time: null` means the mandir has not confirmed it: show "Call the office".
 

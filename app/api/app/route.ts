@@ -1,5 +1,6 @@
 import { community, entries } from "@/content/events";
-import { donorTiers } from "@/content/donors";
+import { tracker } from "@/content/donations";
+import { donorTiers, renovation } from "@/content/donors";
 import { katha, kathaIsOn, retirementHome } from "@/content/katha";
 import { deities, festivals, history, weekly } from "@/content/mandir";
 import { trustees } from "@/content/people";
@@ -36,6 +37,8 @@ export function GET() {
       history,
       trustees,
       donors: donorTiers,
+      donorLists: [renovation],
+      donations: [{ id: "senior-home", ...tracker, currency: "KES", url: link("/donations") }],
     },
     { headers: { "Access-Control-Allow-Origin": "*", "Cache-Control": "public, max-age=300, s-maxage=300, stale-while-revalidate=3600" } },
   );

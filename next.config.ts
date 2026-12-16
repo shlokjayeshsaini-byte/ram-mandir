@@ -41,6 +41,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/about-temple", destination: "/about", permanent: true },
+      { source: "/donors", destination: "/donations#donors", permanent: true },
       { source: "/donation", destination: "/donate", permanent: true },
       { source: "/live", destination: "/community-events", permanent: true },
       { source: "/programmes", destination: "/community-events", permanent: true },

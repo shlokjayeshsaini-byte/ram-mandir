@@ -47,11 +47,12 @@ export const giving = {
 
 export const aartiLine = `every day at ${mandir.aarti.map((t) => t.replace(" ", "\u00a0")).join(" and ")}`;
 
-/** At most five, in plain words. Everything else sits under "Our mandir". */
+/** At most six, in plain words. Everything else sits under "Our mandir". */
 export const nav = [
   { href: "/katha", label: "Ram Katha" },
   { href: "/community-events", label: "Community events" },
   { href: "/retirement-home", label: "Senior home" },
+  { href: "/donations", label: "Donations" },
   { href: "/about", label: "Our mandir" },
   { href: "/visit", label: "Visit" },
 ];
@@ -60,5 +61,4 @@ export const mandirNav = [
   { href: "/darshan", label: "Darshan" },
   { href: "/seva", label: "Seva" },
   { href: "/gallery", label: "Photos" },
-  { href: "/donors", label: "Donors" },
 ];

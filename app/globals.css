@@ -291,17 +291,29 @@ main:focus { outline: none; }
 .gratitude b { font: 400 1.5rem/1.25 var(--display); color: var(--deep); }
 
 /* Donors: the higher the tier, the deeper its shade, and names ease down in size */
-.page-head + .donors { padding-top: clamp(28px, 3vw, 48px); }
 .tier { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 8px 40px; align-items: baseline; padding: 34px 0 32px 28px; border-left: 14px solid var(--shade); border-bottom: 1px solid var(--line); scroll-margin-top: calc(var(--head) + 24px); }
 .tribute { max-width: 900px; margin-bottom: clamp(36px, 5vw, 72px); }
 .tribute .statement { margin-top: 0; }
-.tribute + .tier { border-top: 1px solid var(--line); }
+.tier:first-child { border-top: 1px solid var(--line); }
 .tier-platinum { --shade: var(--darkest); --name: 2.25rem; } .tier-gold { --shade: var(--kesar); --name: 2rem; } .tier-silver { --shade: var(--bhagwa); --name: 1.75rem; } .tier-bronze { --shade: var(--amber); --name: 1.5rem; } .tier-seva { --shade: var(--haldi); --name: 1.375rem; }
 .tier ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px 40px; }
-.gift + .gift { margin-top: 26px; }
-.gift h3 { font: 400 1rem/1.4 var(--body); color: var(--muted); margin: 0 0 12px; }
 .tier li b { display: block; font: 400 var(--name)/1.25 var(--display); color: var(--deep); overflow-wrap: anywhere; }
 .tier li span { display: block; font-size: 1.0625rem; line-height: 1.45; }
+.tier h3 { font: 400 clamp(2rem, 1.500rem + 1.500vw, 2.75rem)/1.1 var(--display); color: var(--deep); }
+
+/* Donation tracker: the proposed building, filling level by level */
+.tracker { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 560px); gap: 32px clamp(40px, 7vw, 120px); align-items: center; margin-top: 2rem; }
+.track-facts { display: grid; gap: 28px; margin-bottom: 1.75rem; }
+.track-facts dt { font-weight: 600; }
+.track-facts dd { font: 400 clamp(2.75rem, 1.700rem + 4vw, 5rem)/1.05 var(--display); color: var(--deep); letter-spacing: -.02em; }
+.track-facts .track-soon { font-size: clamp(2rem, 1.500rem + 2vw, 3rem); letter-spacing: 0; }
+.level { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: 18px; align-items: center; }
+.level-box { display: block; height: 34px; margin-top: 5px; border: 2px solid var(--shade); border-radius: 2px; background: color-mix(in srgb, var(--shade) 14%, #fff); overflow: hidden; }
+.level-box i { display: block; height: 100%; background: var(--shade); }
+.level-name { white-space: nowrap; font-size: 1.0625rem; line-height: 1.2; }
+.level-garden { --shade: var(--haldi); } .level-homes { --shade: var(--amber); } .level-care { --shade: var(--bhagwa); } .level-ground { --shade: var(--kesar); } .level-parking { --shade: var(--darkest); }
+.level-garden .level-box, .level-homes .level-box { margin-inline: 14%; }
+.level-ground + .level-parking { border-top: 3px solid var(--ink); margin-top: 5px; }
 .timeline li { display: grid; grid-template-columns: 300px 1fr; gap: 8px 40px; padding-block: 28px; border-top: 1px solid var(--line); }
 .timeline li > p { font: 400 clamp(1.625rem, 1.3rem + 1vw, 2.25rem)/1.15 var(--display); color: var(--kesar); }
 .timeline h3 { margin-bottom: 6px; }
@@ -458,9 +470,12 @@ summary { padding: 20px 0; font-weight: 600; font-size: 1.25rem; cursor: pointer
   .names { columns: 1; }
   .tier { grid-template-columns: minmax(0, 1fr); padding: 22px 0 20px 18px; --name: 1.5rem; }
   .tier ul { gap: 10px; }
+  .tracker { grid-template-columns: minmax(0, 1fr); margin-top: 1.25rem; }
+  .track-facts { gap: 16px; margin-bottom: 1rem; }
+  .level { grid-template-columns: minmax(0, 1fr) 132px; gap: 12px; }
+  .level-box { height: 20px; margin-top: 4px; }
+  .level-name { font-size: 1rem; }
   .tier li b { font-size: min(var(--name), 1.375rem); }
-  .gift + .gift { margin-top: 18px; }
-  .gift h3 { margin-bottom: 8px; }
   .footer nav { grid-template-columns: 1fr 1fr; }
   .calendar th { text-align: center; padding: 4px 0; }
   .calendar td { height: 62px; }
