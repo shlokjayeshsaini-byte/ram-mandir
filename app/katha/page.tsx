@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { katha, retirementHome } from "@/content/katha";
-import { mandir, SITE_URL } from "@/content/site";
+import { giving, mandir, SITE_URL } from "@/content/site";
 import { shrines } from "@/content/photos";
 import { Arch } from "@/components/Arch";
 import { Bank, Mpesa } from "@/components/Giving";
@@ -59,7 +59,7 @@ export default function KathaPage() {
         </div>
       </section>
       <section className="section" id="give">
-        <div className="wrap"><h2>Donations and seva contributions</h2><p className="lead gap-b">{retirementHome.seva}</p><div className="split"><Mpesa /><Bank /></div></div>
+        <div className="wrap"><h2>Donations and seva contributions</h2><p className="lead gap-b">{retirementHome.seva} The M-Pesa account number has changed since the invitation was printed. Please use {giving.mpesa.account}.</p><div className="split"><Mpesa /><Bank /></div></div>
       </section>
       </PageTabs>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(event) }} />

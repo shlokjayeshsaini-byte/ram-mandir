@@ -1,13 +1,15 @@
 import { giving } from "@/content/site";
 import { CopyValue } from "./CopyValue";
 
-export function Mpesa() {
+export function Mpesa({ project }: { project?: boolean }) {
+  const m = project ? giving.mpesaProject : giving.mpesa;
   return (
     <div className="mpesa">
       <h3>M-Pesa Paybill</h3>
+      <p>{m.use}</p>
       <dl>
-        <div><dt>Paybill number</dt><dd><CopyValue value={giving.mpesa.paybill} label="Paybill number" /></dd></div>
-        <div><dt>Account number</dt><dd><CopyValue value={giving.mpesa.account} label="account number" /></dd></div>
+        <div><dt>Paybill number</dt><dd><CopyValue value={m.paybill} label="Paybill number" /></dd></div>
+        <div><dt>Account number</dt><dd><CopyValue value={m.account} label="account number" /></dd></div>
       </dl>
     </div>
   );

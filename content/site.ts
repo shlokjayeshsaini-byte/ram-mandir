@@ -25,9 +25,14 @@ export const mandir = {
   mapUrl: "https://www.google.com/maps/search/?api=1&query=Shree+Ram+Mandir+Bhanderi+Road+Parklands+Nairobi",
 };
 
-/** Checked against srmnairobi.com/donation and the Ram Katha invitation. */
+/**
+ * M-Pesa accounts: from the mandir (Sushant Bassi), 16 December 2026. They replace
+ * 2000165604, which is still printed on the Ram Katha invitation.
+ * Bank details: srmnairobi.com/donation and the Ram Katha invitation.
+ */
 export const giving = {
-  mpesa: { paybill: "982800", account: "2000165604" },
+  mpesa: { paybill: "982800", account: "2000200404", use: "For the Ram Katha and the daily activities of the mandir" },
+  mpesaProject: { paybill: "982800", account: "2000200404", use: "For the senior home project" },
   ussd: { code: "*299#", step: "Select option 2 to donate", networks: "Safaricom and Airtel" },
   bank: [
     { label: "Beneficiary name", value: "SHREE RAM MANDIR OF NAIROBI, KENYA" },

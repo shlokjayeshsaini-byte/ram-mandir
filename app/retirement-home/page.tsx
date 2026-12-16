@@ -63,7 +63,7 @@ export default function RetirementHome() {
       <section className="section rule-top" id="support"><div className="wrap">
         <h2>Support this noble cause</h2>
         <p className="lead gap-b">The estimated cost is {project.cost}. Contributions in cash or as building materials are gratefully received. To offer materials, please call {mandir.phoneLocal} or <Link href="/visit#contact">write to us</Link>.</p>
-        <div className="split"><Mpesa /><Bank /></div>
+        <div className="split"><Mpesa project /><Bank /></div>
         <div className="actions"><ShareWhatsApp text={`Jai Siya Ram. Shree Ram Mandir, Nairobi plans to build a home for our elders, with 42 beds free of cost for those in need. Please support this noble cause: ${SITE_URL}/retirement-home`} /></div>
       </div></section>
     </PageTabs>
