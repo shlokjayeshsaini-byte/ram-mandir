@@ -31,7 +31,7 @@ export const mandir = {
  * Bank details: srmnairobi.com/donation and the Ram Katha invitation.
  */
 export const giving = {
-  mpesa: { paybill: "982800", account: "2000200404", use: "For the Ram Katha and the daily activities of the mandir" },
+  mpesa: { paybill: "982800", account: "2000165604", use: "For the Ram Katha and the daily activities of the mandir" },
   mpesaProject: { paybill: "982800", account: "2000200404", use: "For the senior home project" },
   ussd: { code: "*299#", step: "Select option 2 to donate", networks: "Safaricom and Airtel" },
   bank: [

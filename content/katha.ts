@@ -1,15 +1,16 @@
-/** Shree Ramcharit Manas Katha, January 2027. Source: the printed invitation. */
+/** Shree Ramcharit Manas Katha, January 2027. Source: the printed invitations; the later flyer gives the venue name and organiser. */
 export const katha = {
   title: "Shree Ramcharit Manas Katha",
   presenter: "Kenya Hindu Community",
+  organiser: "Shree Ram Mandir, Nairobi",
   speaker: "Pujya Bhaishri Rameshbhai Oza",
   dates: "14 to 20 January 2027",
   days: "7 days",
   time: "5:00 pm to 8:00 pm daily",
   after: "Followed by prasad",
-  venue: "Kenya Brahma Samaj Hall",
+  venue: "Kenya Brahma Sabha",
   venueAddress: "3rd Avenue Parklands, Nairobi",
-  venueMap: "https://www.google.com/maps/search/?api=1&query=Kenya+Brahma+Samaj+Hall+3rd+Avenue+Parklands+Nairobi",
+  venueMap: "https://www.google.com/maps/search/?api=1&query=Kenya+Brahma+Sabha+3rd+Avenue+Parklands+Nairobi",
   mantra: "॥ श्री राम जय राम जय जय राम ॥",
   values: "Faith, culture, community, service",
   welcome: "All are welcome",

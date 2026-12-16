@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { katha, retirementHome } from "@/content/katha";
-import { giving, mandir, SITE_URL } from "@/content/site";
+import { mandir, SITE_URL } from "@/content/site";
 import { shrines } from "@/content/photos";
 import { Arch } from "@/components/Arch";
 import { Bank, Mpesa } from "@/components/Giving";
@@ -47,7 +47,7 @@ export default function KathaPage() {
       </section>
       <section className="section rule-top" id="info">
         <div className="wrap three">
-          <div><h2>Getting there</h2><p className="lead">{katha.venue}, {katha.venueAddress}</p><p>Kindly note that the Katha will be held at the Brahma Samaj Hall, not at the mandir.</p><div className="actions"><a className="btn" href={katha.venueMap}>Open in Google Maps</a></div></div>
+          <div><h2>Getting there</h2><p className="lead">{katha.venue}, {katha.venueAddress}</p><p>Kindly note that the Katha will be held at the Kenya Brahma Sabha, not at the mandir.</p><div className="actions"><a className="btn" href={katha.venueMap}>Open in Google Maps</a></div></div>
           <div><h2>Watch live</h2><p className="lead">On YouTube, at <a href={katha.live.url}>@SandipaniTV</a></p><p>For devotees abroad and those unable to attend in person. To learn more about Pujya Bhaishri, please visit <a href={katha.web.url}>{katha.web.label}</a>.</p></div>
           <div><h2>Enquiries</h2><p className="lead"><a href={`tel:${mandir.phone.replace(/\s/g, "")}`}>{mandir.phoneLocal}</a></p><p>Please call the mandir office, or <Link href="/visit#contact">write to us</Link>.</p><div className="actions"><a className="btn btn-line" href={katha.flyer} download>Download the invitation</a></div></div>
         </div>
@@ -59,7 +59,7 @@ export default function KathaPage() {
         </div>
       </section>
       <section className="section" id="give">
-        <div className="wrap"><h2>Donations and seva contributions</h2><p className="lead gap-b">{retirementHome.seva} The M-Pesa account number has changed since the invitation was printed. Please use {giving.mpesa.account}.</p><div className="split"><Mpesa /><Bank /></div></div>
+        <div className="wrap"><h2>Donations and seva contributions</h2><p className="lead gap-b">{retirementHome.seva}</p><div className="split"><Mpesa /><Bank /></div></div>
       </section>
       </PageTabs>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(event) }} />
