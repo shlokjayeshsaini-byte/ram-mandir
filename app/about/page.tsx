@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { founders, history, places, striSabha } from "@/content/mandir";
-import { trustees, umeshSaini } from "@/content/people";
+import { historyLead, trustees } from "@/content/people";
 import { hall, shot } from "@/content/photos";
 import { MandirNav } from "@/components/MandirNav";
 import { PageHead } from "@/components/PageHead";
@@ -18,7 +18,7 @@ export default function About() {
       <PageTabs tabs={[["history", "History"], ["buildings", "Buildings"], ["people", "People"]]}>
       <section className="section" id="history"><div className="wrap">
         <h2>History</h2>
-        <p className="lead gap-b">{umeshSaini.history}</p>
+        <p className="lead gap-b">{historyLead}</p>
         <ol className="timeline">{history.map((h) => <li key={h.when}><p>{h.when}</p><div><h3>{h.title}</h3><p>{h.text}</p></div></li>)}</ol>
         <p className="gap-t">The sale of the Eastleigh plot later paid for residential flats on Desai Road.</p>
       </div></section>
@@ -30,9 +30,6 @@ export default function About() {
         <p className="lead">The mandir is sustained by its Chairman and Managing Committee, the Stri Sabha, the Trustees, the families of the founder members, devotees, volunteers and well-wishers.</p>
         <h3 className="gap-t">Our trustees</h3>
         <ul className="wall">{trustees.map((n) => <li key={n}>{n}</li>)}</ul>
-        <h3 className="gap-t">With gratitude</h3>
-        <p className="statement">{umeshSaini.name}</p>
-        <p className="lead">{umeshSaini.gratitude}</p>
         <div className="split gap-t">
           <details><summary>Founder members ({founders.length})</summary><ul className="names">{founders.map((n) => <li key={n}>{n}</li>)}</ul></details>
           <details><summary>Pioneers of the Stri Sabha, from August 1955 ({striSabha.length})</summary><ul className="names">{striSabha.map((n) => <li key={n}>{n}</li>)}</ul></details>
