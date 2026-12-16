@@ -266,7 +266,7 @@ main:focus { outline: none; }
 .wall { display: flex; flex-wrap: wrap; gap: .1em 1em; font: 400 clamp(1.75rem, 1.1rem + 2.400vw, 3.25rem)/1.35 var(--display); color: var(--maroon); }
 .wall li:nth-child(3n + 2) { color: var(--blue); } .wall li:nth-child(3n) { color: var(--pink); }
 /* Donors: the metal of each tier runs down its side, and names ease down in size */
-.page-head + .donors { padding-top: 8px; }
+.page-head + .donors { padding-top: clamp(28px, 3vw, 48px); }
 .tier { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 8px 40px; align-items: baseline; padding: 34px 0 32px 28px; border-left: 14px solid var(--metal); border-bottom: 1px solid var(--line); scroll-margin-top: calc(var(--head) + 24px); }
 .tribute { max-width: 900px; margin-bottom: clamp(36px, 5vw, 72px); }
 .tribute .statement { margin-top: 0; }
