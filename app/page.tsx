@@ -3,7 +3,7 @@ import { Photo } from "@/components/Photo";
 import Link from "next/link";
 import { katha, kathaIsOn } from "@/content/katha";
 import { community } from "@/content/events";
-import { mandir } from "@/content/site";
+import { aartiLine, mandir } from "@/content/site";
 import { hall, janmashtami, kitchen, krishna, pot, shrines, sunderkand, temple } from "@/content/photos";
 import { builtOn } from "@/lib/today";
 import { Building } from "@/components/Building";
@@ -36,6 +36,7 @@ export default function Home() {
             <Link className="btn" href="/visit">Plan your visit</Link>
             <a className="btn btn-line wide" href={`tel:${mandir.phone.replace(/\s/g, "")}`}>Call {mandir.phoneLocal}</a>
           </div>
+          <p className="aarti-line">Aarti {aartiLine}</p>
           <TodayLine builtOn={today} />
         </div>
         <div className="hero-scene">
@@ -77,6 +78,7 @@ export default function Home() {
         <div className="wrap days">
           <div>
             <h2>This week at the mandir</h2>
+            <p className="lead gap-b">Aarti is held {aartiLine}.</p>
             <Week builtOn={today} />
             <div className="actions"><Link className="btn" href="/community-events#calendar">View the calendar</Link></div>
           </div>

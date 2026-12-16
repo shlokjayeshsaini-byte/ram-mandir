@@ -16,7 +16,7 @@ export function Week({ builtOn }: { builtOn: string }) {
         return (
           <li key={iso} className={i ? undefined : "is-today"}>
             <p className="week-day"><b>{i === 0 ? "Today" : i === 1 ? "Tomorrow" : say(iso, { weekday: "long" })}</b><span>{say(iso, { day: "numeric", month: "long" })}</span></p>
-            <div>{list.length ? list.map((e) => <p key={e.slug}><Link href={e.href}>{e.name}</Link><span>{e.time ?? (e.kind === "satsang" ? "Please call for the time" : "")}</span></p>) : <p className="week-none">No group programme is listed</p>}</div>
+            <div>{list.length ? list.map((e) => <p key={e.slug}><Link href={e.href}>{e.name}</Link><span>{e.time ?? (e.kind === "satsang" ? "Please call for the time" : "")}</span></p>) : <p className="week-none">Morning and evening aarti</p>}</div>
           </li>
         );
       })}

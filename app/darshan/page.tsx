@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { aartiLine } from "@/content/site";
 import { deities } from "@/content/mandir";
 import { hall, shrineList } from "@/content/photos";
 import { Bell } from "@/components/Bell";
@@ -13,7 +14,7 @@ export default function DarshanPage() {
     <>
       <MandirNav here="/darshan" />
       <div className="section darshan-head"><div className="wrap">
-        <div><h1>Darshan</h1><p className="lead">May these images bring you closer to the divine, wherever you are. Select a shrine for a full view.</p></div>
+        <div><h1>Darshan</h1><p className="lead">May these images bring you closer to the divine, wherever you are. Select a shrine for a full view.</p><p>At the mandir, aarti is held {aartiLine}.</p></div>
         <Bell />
       </div>
       <div className="wrap"><Viewer arches className="shrines shrines-all" shots={shrineList} /></div></div>

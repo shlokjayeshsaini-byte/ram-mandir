@@ -37,8 +37,8 @@ Set `RESEND_API_KEY` and `RESEND_FROM` (see `.env.example`). Without them the fo
 
 ## To confirm with the committee
 
-1. Darshan and aarti hours, and start times for the weekly satsangs.
-2. The full list of trustees. Three are shown.
+1. Darshan hours, and start times for the weekly satsangs.
+2. The title to use before Vidya Parihar, and the dates of Shravan Maas.
 3. The names on the Durga Maa, Mataji and Lakshmi Narayan photographs.
 4. The first-visit guidance on `/visit`, which is general mandir etiquette.
 5. Festival dates, which follow the New Delhi panchang.
@@ -47,7 +47,7 @@ Set `RESEND_API_KEY` and `RESEND_FROM` (see `.env.example`). Without them the fo
 
 ## Sources
 
-srmnairobi.com, the Ram Katha invitation, the mandir's printed posters (office number 0796 206 292), the mandir's New Year announcement, ayyappakenya.org, the Hindu Council of Kenya newsletter of July 2024, People Daily of 25 January 2024, and the High Commission of India in Nairobi (December 2025 visit).
+Trustees, aarti times and the yearly programme: the mandir, 16 December 2026. Others: srmnairobi.com, the Ram Katha invitation, the mandir's printed posters (office number 0796 206 292), the mandir's New Year announcement, ayyappakenya.org, the Hindu Council of Kenya newsletter of July 2024, People Daily of 25 January 2024, and the High Commission of India in Nairobi (December 2025 visit).
 
 Fonts: Tiro Devanagari Hindi and Mukta, SIL Open Font License.
 

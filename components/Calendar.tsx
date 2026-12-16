@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { aartiLine } from "@/content/site";
 import { useState, useSyncExternalStore } from "react";
 import { addDays, entriesOn, isoDay, kinds, type Kind } from "@/content/events";
 
@@ -82,7 +83,7 @@ export function Calendar({ builtOn }: { builtOn: string }) {
                 </li>
               ))}
             </ul>
-          ) : <p>No programme is listed for this day.</p>}
+          ) : <p>Aarti is held {aartiLine}. No other programme is listed for this day.</p>}
         </div>
       </div>
     </div>

@@ -27,7 +27,7 @@ export default function About() {
       <section className="section" id="people"><div className="wrap">
         <h2>Those who serve the mandir</h2>
         <p className="lead">The mandir is sustained by its Chairman and Managing Committee, the Stri Sabha, the Trustees, the families of the founder members, devotees, volunteers and well-wishers.</p>
-        <h3 className="gap-t">Among our trustees</h3>
+        <h3 className="gap-t">Our trustees</h3>
         <ul className="wall">{trustees.map((n) => <li key={n}>{n}</li>)}</ul>
         <div className="split gap-t">
           <details><summary>Founder members ({founders.length})</summary><ul className="names">{founders.map((n) => <li key={n}>{n}</li>)}</ul></details>

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { hall } from "@/content/photos";
-import { mandir } from "@/content/site";
+import { aartiLine, mandir } from "@/content/site";
 import { ContactForm } from "@/components/ContactForm";
 import { PageHead } from "@/components/PageHead";
 import { PageTabs } from "@/components/PageTabs";
@@ -27,7 +27,7 @@ export default function Visit() {
       <section className="section" id="here"><div className="wrap three">
         <div><h2>Getting here</h2><p className="lead">The mandir is on Bhanderi Road in Parklands.</p><div className="actions"><a className="btn" href={mandir.mapUrl}>Open in Google Maps</a></div></div>
         <div><h2>Parking</h2><p className="lead">Parking is available on two underground levels at the Ram Krishna Hall.</p></div>
-        <div><h2>Opening hours</h2>{mandir.darshanHours ? <dl className="places">{mandir.darshanHours.map((h) => <div key={h.label}><dt>{h.label}</dt><dd>{h.time}</dd></div>)}</dl> : <p className="lead">Please call the mandir office for darshan and aarti times.</p>}<div className="actions"><a className="btn btn-line" href={tel}>Call {mandir.phoneLocal}</a></div></div>
+        <div><h2>Aarti and darshan</h2><p className="lead">Aarti is held {aartiLine}.</p>{mandir.darshanHours ? <dl className="places">{mandir.darshanHours.map((h) => <div key={h.label}><dt>{h.label}</dt><dd>{h.time}</dd></div>)}</dl> : <p>For darshan hours, please call the mandir office.</p>}<div className="actions"><a className="btn btn-line" href={tel}>Call {mandir.phoneLocal}</a></div></div>
       </div></section>
       <section className="section rule-top" id="first"><div className="wrap">
         <h2>Guidance for your first visit</h2>

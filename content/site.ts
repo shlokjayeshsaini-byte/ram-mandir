@@ -18,6 +18,8 @@ export const mandir = {
   /** Office number printed on the mandir's 2024 and 2025 posters. */
   phone: "+254 796 206 292",
   phoneLocal: "0796 206 292",
+  /** Daily aarti, confirmed by the mandir on 16 December 2026. */
+  aarti: ["7:00 am", "7:00 pm"],
   /** e.g. [{ label: "Morning", time: "6:30 am to 12:00 noon" }] */
   darshanHours: null as { label: string; time: string }[] | null,
   facebook: "https://www.facebook.com/ShreeRamMandirNairobi",
@@ -38,6 +40,8 @@ export const giving = {
     { label: "Branch code", value: "008" },
   ],
 };
+
+export const aartiLine = `every day at ${mandir.aarti.join(" and ")}`;
 
 /** At most five, in plain words. Everything else sits under "Our mandir". */
 export const nav = [

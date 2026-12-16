@@ -5,7 +5,7 @@ import { community } from "@/content/events";
 import { katha, kathaIsOn } from "@/content/katha";
 import { weekly } from "@/content/mandir";
 import { janmashtami, sunderkand } from "@/content/photos";
-import { mandir, SITE_URL } from "@/content/site";
+import { aartiLine, mandir, SITE_URL } from "@/content/site";
 import { builtOn } from "@/lib/today";
 import { Calendar } from "@/components/Calendar";
 import { Festivals } from "@/components/Festivals";
@@ -30,6 +30,7 @@ export default function CommunityEvents() {
       <PageTabs tabs={[["calendar", "Calendar"], ["classes", "Free programmes"], ["weekly", "Weekly satsangs"], ["festivals", "Festivals"]]}>
       <section className="section" id="calendar"><div className="wrap">
         <h2>Calendar</h2>
+        <p className="lead gap-b">Aarti is held {aartiLine}.</p>
         <Calendar builtOn={builtOn()} />
         <div className="actions"><a className="btn" href={`${SITE_URL.replace(/^https?/, "webcal")}/calendar.ics`}>Add the calendar to my phone</a><a className="btn btn-line" href="/calendar.ics" download>Download the calendar</a></div>
         <p className="gap-t">Weekly programmes may change around festivals. Please call {mandir.phoneLocal} to confirm before you travel.</p>

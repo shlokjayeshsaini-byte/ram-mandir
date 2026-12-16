@@ -40,7 +40,7 @@ const slugify = (s: string) => s.toLowerCase().replace(/[^a-z]+/g, "-").replace(
 
 export const entries: Entry[] = [
   { slug: "ram-katha", kind: "katha", name: katha.title, place: `${katha.venue}, ${katha.venueAddress}`, href: "/katha", time: "5:00 pm to 8:00 pm", start: "17:00", end: "20:00", from: "2027-01-14", to: "2027-01-20" },
-  ...festivals.map((f): Entry => ({ slug: slugify(f.name), kind: "festival", name: f.name, place: here, href: "/community-events#festivals", time: null, from: f.from ?? f.on, to: f.to ?? f.on })),
+  ...festivals.filter((f) => !f.unconfirmed).map((f): Entry => ({ slug: slugify(f.name), kind: "festival", name: f.name, place: here, href: "/community-events#festivals", time: null, from: f.from ?? f.on, to: f.to ?? f.on })),
   ...community.map((c): Entry => ({ slug: c.slug, kind: "community", name: c.name, place: here, href: `/community-events#${c.slug}`, time: c.time, start: c.start, end: c.end, day: c.day })),
   ...weekly.map((w): Entry => ({ slug: slugify(w.name), kind: "satsang", name: w.name, place: here, href: "/community-events#weekly", time: w.time, day: w.day })),
 ];
