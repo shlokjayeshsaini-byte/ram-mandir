@@ -52,4 +52,5 @@ export const mandirNav = [
   { href: "/darshan", label: "Darshan" },
   { href: "/seva", label: "Seva" },
   { href: "/gallery", label: "Photos" },
+  { href: "/donors", label: "Donors" },
 ];

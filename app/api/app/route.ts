@@ -1,4 +1,5 @@
 import { community, entries } from "@/content/events";
+import { donorTiers } from "@/content/donors";
 import { katha, kathaIsOn, retirementHome } from "@/content/katha";
 import { deities, festivals, history, weekly } from "@/content/mandir";
 import { trustees } from "@/content/people";
@@ -34,6 +35,7 @@ export function GET() {
       deities,
       history,
       trustees,
+      donors: donorTiers,
     },
     { headers: { "Access-Control-Allow-Origin": "*", "Cache-Control": "public, max-age=300, s-maxage=300, stale-while-revalidate=3600" } },
   );

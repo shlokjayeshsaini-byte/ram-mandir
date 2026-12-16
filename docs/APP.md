@@ -4,7 +4,7 @@
 
     GET https://ram-mandir-swart.vercel.app/api/app
 
-It returns JSON with `version: 1`: `mandir`, `giving`, `katha`, `calendar`, `community`, `weekly`, `festivals`, `seniorHome`, `darshan`, `albums`, `deities`, `history`, `trustees`. Picture and page addresses are complete links. No key is needed and any origin may read it. Read it when the app opens and keep the last copy for offline use. Use one `API_URL` setting in the app, so moving to srmnairobi.com is a one-line change.
+It returns JSON with `version: 1`: `mandir`, `giving`, `katha`, `calendar`, `community`, `weekly`, `festivals`, `seniorHome`, `darshan`, `albums`, `deities`, `history`, `trustees`, `donors` (tiers, highest first). Picture and page addresses are complete links. No key is needed and any origin may read it. Read it when the app opens and keep the last copy for offline use. Use one `API_URL` setting in the app, so moving to srmnairobi.com is a one-line change.
 
 Calendar entries are either weekly (`day`, 0 is Sunday) or dated (`from`, `to`). `start` and `end` are Nairobi times. `time: null` means the mandir has not confirmed it: show "Call the office".
 
