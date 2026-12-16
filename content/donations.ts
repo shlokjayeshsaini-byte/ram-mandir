@@ -7,7 +7,7 @@ import { project } from "./retirement-home";
  */
 const entries: { from: string; amount: number }[] = [
   { from: "Dr Umesh Chandra Saini & Krishna Saini", amount: 100_000_000 },
-  { from: "Jayesh & Shalya Saini", amount: 100_000_000 },
+  { from: "Shalya Saini", amount: 100_000_000 },
   { from: "Sale of the mandir’s former apartments", amount: 130_000_000 },
 ];
 
