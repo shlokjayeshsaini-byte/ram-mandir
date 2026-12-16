@@ -2,9 +2,8 @@
  * Facts about the mandir. Edit here; every page reads from this file.
  * Anything set to null is not shown until it is filled in.
  */
-const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-/** Follows the live domain on Vercel by itself, so shared links always carry a working picture. */
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || (vercelHost ? `https://${vercelHost}` : "https://srmnairobi.com");
+/** The address in shared links and the app feed. Change it to https://srmnairobi.com once that domain shows this site. */
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://ram-mandir-swart.vercel.app";
 
 export const mandir = {
   name: "Shree Ram Mandir",
