@@ -9,7 +9,7 @@ export type Donor = { name: string; note?: string };
 export type DonorTier = { id: string; title: string; about: string | null; donors: Donor[] };
 
 export const donorTiers: DonorTier[] = [
-  { id: "platinum", title: "Platinum", about: "KES 100 million and above", donors: [{ name: "Dr Umesh Chandra Saini & Krishna Saini" }, { name: "Shalya Saini" }] },
+  { id: "platinum", title: "Platinum", about: "KES 100 million and above", donors: [{ name: "Dr UC & Krishna Saini" }, { name: "Jayesh & Shalya Saini" }] },
   { id: "gold", title: "Gold", about: "KES 50 million and above", donors: [] },
   { id: "silver", title: "Silver", about: "KES 5 million to 50 million", donors: [] },
   { id: "bronze", title: "Bronze", about: "KES 1 million to 5 million", donors: [] },
