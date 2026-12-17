@@ -5,8 +5,8 @@
  */
 export const project = {
   name: "Shree Ram Mandir Community Centre",
-  title: "A retirement home for our elders",
-  lead: "With the blessings of Shree Ram, the mandir plans to build a community centre beside the temple. At its heart is a home where our elders may live with dignity, comfort and care.",
+  title: "A retirement home for our Hindu elders",
+  lead: "With the blessings of Shree Ram, the mandir plans to build a community centre beside the temple. At its heart is a home where our Hindu elders may live with dignity, comfort and care.",
   cost: "KES 1 billion",
   why: [
     "In many of our homes, children go abroad to study in the UK, the USA, Canada, Australia and other countries, and most settle there. They wish to see their ageing parents well cared for, while many parents prefer to remain in Kenya.",

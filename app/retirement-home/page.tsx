@@ -13,9 +13,9 @@ import { PageTabs } from "@/components/PageTabs";
 
 export const metadata: Metadata = {
   title: "Senior home",
-  description: "The proposed Shree Ram Mandir Community Centre in Parklands, Nairobi: a home for elders with 142 beds, a medical centre, a temple extension and halls. Estimated cost KES 1 billion.",
+  description: "The proposed Shree Ram Mandir Community Centre in Parklands, Nairobi: a home for our Hindu elders with 142 beds, a medical centre, a temple extension and halls. Estimated cost KES 1 billion.",
   alternates: { canonical: "/retirement-home" },
-  openGraph: { title: "Shree Ram Mandir Community Centre", description: "A home for our elders, beside the mandir in Parklands, Nairobi.", images: [{ url: "/brand/community-centre.jpg", width: 1200, height: 630 }] },
+  openGraph: { title: "Shree Ram Mandir Community Centre", description: "A home for our Hindu elders, beside the mandir in Parklands, Nairobi.", images: [{ url: "/brand/community-centre.jpg", width: 1200, height: 630 }] },
 };
 
 export default function RetirementHome() {
@@ -24,7 +24,7 @@ export default function RetirementHome() {
       <section className="home-band home-top">
         <div className="wrap home-grid">
           <div>
-            <h1>A home for our elders</h1>
+            <h1>A home for our Hindu elders</h1>
             <p className="milestone">{project.name}</p>
             <p className="lead">{project.lead}</p>
             <dl className="big-facts">
@@ -79,7 +79,7 @@ export default function RetirementHome() {
         <h2>Support this noble cause</h2>
         <p className="lead gap-b">The estimated cost is {project.cost}. Contributions in cash or as building materials are gratefully received. To offer materials, please call {mandir.phoneLocal} or <Link href="/visit#contact">write to us</Link>.</p>
         <div className="split"><Mpesa project /><Bank /></div>
-        <div className="actions"><Link className="btn" href="/donations">Follow the donations</Link><ShareWhatsApp text={`Jai Siya Ram. Shree Ram Mandir, Nairobi plans to build a community centre beside the temple, with a home for our elders. Please support this noble cause: ${SITE_URL}/retirement-home`} /></div>
+        <div className="actions"><Link className="btn" href="/donations">Follow the donations</Link><ShareWhatsApp text={`Jai Siya Ram. Shree Ram Mandir, Nairobi plans to build a community centre beside the temple, with a home for our Hindu elders. Please support this noble cause: ${SITE_URL}/retirement-home`} /></div>
       </div></section>
     </PageTabs>
     </>

@@ -19,7 +19,7 @@ export default function Seva() {
         <div><h2>Food for 2,000 children</h2><p className="lead">On 12 January 2026, volunteers prepared a food donation for 2,000 children.</p><p>This is a long tradition of the mandir. At Eastleigh, around 500 children were fed every Sunday.</p></div>
       </div></section>
       <section className="section rule-top"><div className="wrap split mid">
-        <div><h2>Care for those in need</h2><p className="lead">The mandir regularly donates food, milk, medicines and other essentials.</p><p>The mandir now plans <Link href="/retirement-home">a home for our elders</Link>, with 42 beds to be offered completely free of cost.</p></div>
+        <div><h2>Care for those in need</h2><p className="lead">The mandir regularly donates food, milk, medicines and other essentials.</p><p>The mandir now plans <Link href="/retirement-home">a home for our Hindu elders</Link>, with 42 beds to be offered completely free of cost.</p></div>
         <Pic shot={carrots} sizes="(max-width: 900px) 92vw, 600px" />
       </div></section>
       <section className="section rule-top"><div className="wrap">

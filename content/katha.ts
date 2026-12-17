@@ -27,11 +27,11 @@ export const katha = {
 };
 
 export const retirementHome = {
-  title: "A retirement home for our elders",
+  title: "A retirement home for our Hindu elders",
   milestone: "A historic milestone",
   seva: "Be a part of this divine seva.",
   body: "Join us in devotion and unity. The Katha supports the proposed first-ever Mega Community Retirement Home, within the Ram Mandir premises in Parklands.",
-  line: "By us, for our elders, dedicated to a dignified way of life.",
+  line: "By us, for our Hindu elders, dedicated to a dignified way of life.",
   close: "Let us build this legacy of care together.",
 };
 

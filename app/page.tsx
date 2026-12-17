@@ -101,8 +101,8 @@ export default function Home() {
       <section className="home-band">
         <div className="wrap home-grid">
           <div>
-            <h2>A home for our elders</h2>
-            <p className="lead">With the blessings of Shree Ram, the mandir plans to build a community centre beside the temple. At its heart is a home where our elders may live with dignity, comfort and care. The mandir knows of no other facility like it in East and Central Africa.</p>
+            <h2>A home for our Hindu elders</h2>
+            <p className="lead">With the blessings of Shree Ram, the mandir plans to build a community centre beside the temple. At its heart is a home where our Hindu elders may live with dignity, comfort and care. The mandir knows of no other facility like it in East and Central Africa.</p>
             <dl className="big-facts">
               <div><dt>residential beds, from shared rooms to private apartments</dt><dd>142</dd></div>
               <div><dt>beds to be offered completely free of cost to elders in need</dt><dd>42</dd></div>

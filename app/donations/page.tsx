@@ -17,7 +17,7 @@ export default function Donations() {
       <PageHead title="Donations" lead="With heartfelt gratitude to all who give in the service of Shree Ram." sections={sections} />
       <PageTabs tabs={sections}>
         <section className="section" id="senior-home"><div className="wrap">
-          <h2>A home for our elders</h2>
+          <h2>A home for our Hindu elders</h2>
           <p className="milestone">{tracker.name}</p>
           <Tracker />
         </div></section>
