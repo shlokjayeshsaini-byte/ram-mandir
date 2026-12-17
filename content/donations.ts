@@ -6,8 +6,8 @@ import { project } from "./retirement-home";
  * With no entries the page says the total will follow, and shows no figure.
  */
 const entries: { from: string; amount: number }[] = [
-  { from: "Dr Umesh Chandra Saini & Krishna Saini", amount: 100_000_000 },
-  { from: "Shalya Saini", amount: 100_000_000 },
+  { from: "Dr UC & Krishna Saini", amount: 100_000_000 },
+  { from: "Jayesh & Shalya Saini", amount: 100_000_000 },
   { from: "Sale of the mandir’s former apartments", amount: 130_000_000 },
 ];
 
